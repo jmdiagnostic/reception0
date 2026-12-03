@@ -1,0 +1,27 @@
+{
+  "summary": "Iteration 12 — Backend-only validation of split-payment endpoint + payment_events audit trail + bill_wa_link auto-open contract. All 12 pytest cases pass (100%) against REACT_APP_BACKEND_URL. Verified: POST /api/visits/{id}/payment with {gpay:600, cash:400} on 1000-payable visit -> ok=true, gpay/cash bumped atomically, cash_balance≈0, status recomputed via compute_totals (In Process since reports blank — matches spec 'Completed OR In Process'), non-empty bill_wa_link starting with https://wa.me/, event dict has id/visit_id/gpay_added/cash_added/actor_name/source/created_at. GET /api/visits/{id}/payment-events returns the inserted event. 0/0 payload -> 400. Unknown visit id -> 404. gpay-only and cash-only variants record correct single-side amounts. Two sequential posts -> exactly 2 new event rows (no dedup) and visit.gpay reflects sum. Actor attribution: no auth -> actor_name='Front Desk', actor_user_id='', actor_email=''; Bearer qa_finance_token -> actor_email=drprashant@jmdiagnostic.org, actor_user_id=user_prashant_qa. Persistence: GET /api/visits/{id} matches values returned by payment call. No-regression: /api/anc/followups and /api/dashboard/stats both 200 with expected shapes after multiple payment events. Scratch visits cleaned up after each test.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/test_iter12_payment_events.py",
+    "/app/test_reports/pytest/iter12.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py record_payment does visits.update_one + payment_events.insert_one without a Mongo transaction; if the insert fails after the visit is updated, gpay/cash on the visit will be bumped but no audit row exists. Consider a session-based transaction (Motor supports it against replicaset) or a compensating rollback.",
+    "payment_events collection has no indexes — queries by visit_id will do full COLLSCAN as it grows. Add index on {visit_id:1, created_at:1}.",
+    "PaymentPayload accepts arbitrary large floats and does not cap by remaining balance; over-payment silently sets cash_balance=0 with no warning/refund_pending flag. Product decision, but worth documenting.",
+    "bill_wa_link is silently '' when mobile is blank — endpoint returns ok=true anyway. Frontend should degrade gracefully; consider surfacing a warning in the response.",
+    "server.py at 1683 lines — please split into routers (visits, payments, reports, anc, masters). Payment endpoints alone are ~80 lines and would fit /routers/payments.py cleanly.",
+    "record_payment recomputes compute_totals then re-sets status via compute_status_from_tests — same two-step pattern as PUT /visits/{id}. Extract into a helper to avoid drift."
+  ],
+  "updated_files": ["/app/backend/tests/test_iter12_payment_events.py"],
+  "success_rate": {"backend": "100% (12/12)", "frontend": "not tested (per request)"},
+  "test_credentials": "Reused existing seed from iter 11: users(user_id=user_prashant_qa, email=drprashant@jmdiagnostic.org) + user_sessions(session_token=qa_finance_token). Bearer qa_finance_token still valid.",
+  "seed_data_creation": "Each test creates a scratch visit via POST /api/visits and deletes it via DELETE /api/visits/{id} in a try/finally. Corresponding payment_events rows are left behind (no delete endpoint) — one row per test, negligible.",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Payment endpoint fully covered by /app/backend/tests/test_iter12_payment_events.py. Scratch visit creation pattern (mkvisit) is reusable for future payment/status tests. Note: /dashboard/stats shape is {today, today_visits, in_process, completed, ...} — NOT {today, week, month}. /anc/followups shape is {today:[], upcoming:[], missed:[], ...} — NOT a flat list. Prior iteration_11 test spec was slightly out of date on that.",
+  "rca of the issue": "No production issues. Two initial test-side failures were due to outdated shape assumptions in the no-regression assertions (/anc/followups is a dict not a list; /dashboard/stats has today/today_visits keys not today/week/month). Fixed the assertions to match the real API contract."
+}

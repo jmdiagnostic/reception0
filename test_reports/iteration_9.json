@@ -1,0 +1,21 @@
+{
+  "summary": "Iter 9 (bug fix) — Reports tab in VisitDetail now has inline editable textareas (X-Ray/USG/ECG) with Save button, Unsaved indicator, dirty tracking, and PUT /api/visits/{id} partial-update integration. All 5 pytest backend tests pass and full UI flow verified via Playwright (create visit → open Reports tab → type → Unsaved appears → Save → persists → WhatsApp doctor_ecg link becomes populated → placeholder shown when no X/U/E tests).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/test_iter9_reports_editable.py",
+    "/app/test_reports/pytest/iter9.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "VisitDetail.jsx is ~375 lines; still fine but nearing split threshold — consider extracting ReportEditor, WaLink, Card/Row/Field helpers into separate files as this page grows.",
+    "The old `Pre` helper (line 250) is now unused after replacing with `ReportEditor`; safe to remove.",
+    "Textarea onChange computes `dirty` by comparing against the `value` prop; that's correct now, but if `value` updates while user is typing (e.g., background refetch), local `text` won't reconcile until the useEffect runs — acceptable since it also resets dirty flag."
+  ],
+  "updated_files": ["/app/backend/tests/test_iter9_reports_editable.py"],
+  "success_rate": {"backend": "100% (5/5)", "frontend": "100% (all assertions)"},
+  "seed_data_creation": "Two temporary visits created and deleted during tests (TEST_ECG_Editable, TEST_XU_Editable, TEST_UI_Reports, TEST_NoReports).",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "The report editor is at /visits/:id → Reports tab. Backend PUT /api/visits/{id} accepts partial payloads for xray_report / usg_report / ecg_findings and is idempotent. WhatsApp doctor_* links require BOTH doctor_mobile and the corresponding report field populated. Prev iter 8 conditional rendering (placeholder when no X/U/E tests) still works."
+}

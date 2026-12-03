@@ -1,0 +1,33 @@
+{
+  "summary": "Iter6 re-engagement layer on Patient Master fully tested. 14/14 backend tests pass, 21/21 iter5 regression tests pass, frontend flows validated end-to-end (presets, filters, per-row Re-engage with WA tab open, row disappears with only_unsent, metric card, FinanceGate for anon).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_iter6_reengagement.py",
+    "/app/backend/tests/test_iter5_reports.py",
+    "/app/test_reports/pytest/iter6.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py getting large (~1362 lines) — future refactor into modular route files (patients.py, reports.py) would help maintainability.",
+    "reengagement_log lookup fetches full collection into memory each request (line 821). Fine at current scale (~few hundred entries) but should switch to targeted $lookup or per-mobile query if the log grows to 10k+.",
+    "min_ltv/dormant_days applied post-aggregation in Python loop; DB-side $match after $group would be more efficient at 10k+ patients (current 2231 is fine)."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_iter6_reengagement.py (new)"
+  ],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "test_credentials": "Bearer qa_finance_token (finance), Bearer qa_nonwhite_token (403), cookie session_token=qa_finance_token for browser",
+  "seed_data_creation": "None — cleaned db.reengagement_log before and after tests. Tests are idempotent (use fixture teardown).",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iter6 re-engagement flow is stable. build_reengagement_msg is bilingual (English+Marathi), months_since uses max(1, days//30). db.reengagement_log stores {mobile, patient_name, sent_at}. Real dataset has exactly 6 patients matching dormant>=90d + LTV>=₹5K. WA link is https://wa.me/91<mobile>?text=... but the WhatsApp domain redirects to api.whatsapp.com/send/ in the browser — this is external behavior, not a bug (backend test asserts wa.me/ prefix on the source URL).",
+  "verification_evidence": {
+    "backend_pytest": "14 passed in 3.60s (iter6) + 21 passed in 2.41s (iter5 regression)",
+    "frontend_ui": "6 metric cards incl. Dormant 90+ Days (count · worth). Presets 90d+5K, 180d+10K, 1yr+, Clear all set inputs correctly. Per-row Re-engage opens WA tab AND marks (toast + row removed with only_unsent). Batch button disabled state respected. FinanceGate shown for unauth."
+  }
+}

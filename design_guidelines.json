@@ -1,0 +1,140 @@
+{
+  "project_name": "JM Diagnostic Centre Management System",
+  "theme": {
+    "mode": "light",
+    "justification": "Clinical environments require high contrast and a sterile, clean feel. Light mode is optimal for scan-speed readability in well-lit clinics, preventing visual refraction of dense tabular data. A dark mode toggle can be included for low-light administrative work."
+  },
+  "typography": {
+    "primary_heading": "Manrope",
+    "secondary_body": "IBM Plex Sans",
+    "rationale": "Manrope provides clean, geometric but approachable structure for headings, while IBM Plex Sans excels in dense data grids, numerals, and clinical scan-speed readability. Avoids generic Inter/Roboto.",
+    "rules": [
+      "Use Manrope for all headings (H1-H4) to provide a geometric, clean, and modern medical feel.",
+      "Use IBM Plex Sans for all body text, tables, and data grids. It offers superior legibility for numerals, medical codes, and dense information.",
+      "Strictly avoid Inter, Roboto, Lato, and Space Grotesk.",
+      "Headings > 32px must use tight tracking (tracking-tight)."
+    ],
+    "scale": {
+      "h1": "text-3xl sm:text-4xl font-bold tracking-tight",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-sm sm:text-base leading-relaxed",
+      "labels": "text-xs font-semibold tracking-[0.2em] uppercase"
+    }
+  },
+  "colors": {
+    "strategy": "Archetype 1: Organic & Earthy (Clinical Variant). Calm Neutrals.",
+    "css_variables": {
+      "--background": "210 40% 98%",
+      "--foreground": "222 47% 11%",
+      "--card": "0 0% 100%",
+      "--card-foreground": "222 47% 11%",
+      "--popover": "0 0% 100%",
+      "--popover-foreground": "222 47% 11%",
+      "--primary": "215 25% 27%",
+      "--primary-foreground": "210 40% 98%",
+      "--secondary": "214 32% 91%",
+      "--secondary-foreground": "222 47% 11%",
+      "--muted": "214 32% 91%",
+      "--muted-foreground": "215 16% 47%",
+      "--accent": "201 96% 32%",
+      "--accent-foreground": "210 40% 98%",
+      "--destructive": "0 84% 60%",
+      "--destructive-foreground": "210 40% 98%",
+      "--border": "214 32% 91%",
+      "--input": "214 32% 91%",
+      "--ring": "215 25% 27%",
+      "--radius": "0.5rem"
+    },
+    "rules": [
+      "Use Slate as the foundational neutral. Use Medical Cerulean/Ice Blue as the action color.",
+      "NEVER use Teal Green or Teal Blue (#1B93A4) as per clinical dashboard anti-patterns.",
+      "Status colors (Red/Amber/Green) must be reserved strictly for alerts, overdue payments, and completed statuses. Do not use them for decoration."
+    ]
+  },
+  "surfaces_and_spacing": {
+    "style": "Flat Solid (Clinical)",
+    "rules": [
+      "No Glassmorphism. Medical apps require flat solid surfaces to prevent visual refraction of data.",
+      "Borders: 1px solid subtle border (border-slate-200) on all cards and tables.",
+      "Border Radius: Subtle roundness, max 8px (rounded-md or rounded-lg).",
+      "Shadows: Minimal ambient shadow (shadow-sm) on hover states only.",
+      "Spacing: Dense and compact spacing for data grids (gap-4 or gap-6). Standardize container padding to p-6."
+    ],
+    "bento_grid": "Mode B (High Density Grid) - Use grid-cols-1 md:grid-cols-3 lg:grid-cols-4 for the dashboard."
+  },
+  "layouts": {
+    "global": "Sidebar-Nav Layout. Fixed left sidebar (w-64) with main content area. Sidebar contains primary navigation to Dashboard, Visits, Test Master, Doctors, ANC, Alerts.",
+    "dashboard": "Top row: Key metrics (Today's Visits, Pending Payments, ANC Due). Middle row: Month-to-date revenue vs RC chart. Bottom row: Rapid scan list of active visits.",
+    "visits_list": "Dense Data Grid. Full-width table with sticky header. Include filters above the table (Date, Status, Doctor, Test-type).",
+    "visit_detail": "Tabbed Interface. Left column: Patient sticky summary card. Right column: Tabs (Overview | Reports | Payments | WhatsApp Links | Receipt | ECG).",
+    "forms": "Multi-column grid for New Visit form. Group related fields (Patient Info, Test Selection, Payment Calc) into distinct bordered sections.",
+    "anc_follow_ups": "List view for ANC Follow-ups showing today / upcoming / missed appointments. Includes a one-click CTA for WhatsApp Marathi reminders.",
+    "monthly_rc": "Report page allowing filtering by month and grouping by doctor with an export CTA.",
+    "test_master": "Standard CRUD table view for Test Rate Master.",
+    "doctors_master": "Standard CRUD table for Doctors, tracking name, mobile, and RC eligibility.",
+    "payment_alerts": "Action-oriented list focusing only on overdue balances with direct payment resolution flows."
+  },
+  "components": {
+    "tables": "Use Shadcn Table. Dense styling (py-2 px-3 cells). Sticky headers. Zebra striping for readability on long lists.",
+    "tabs": "Use Shadcn Tabs. Override fixed heights (h-auto) to prevent content cutoff.",
+    "forms": "Use Shadcn Form, Input, Select. Multi-select for Test Selection. Auto-calculate fields must have a distinct read-only visual state (e.g., bg-slate-50).",
+    "buttons": "Pill-shaped or slightly rounded (rounded-md). Clear hover states (hover:bg-slate-800 hover:text-white).",
+    "status_pills": "Small badge components with soft backgrounds and dark text (e.g., bg-green-100 text-green-800 for 'Completed')."
+  },
+  "motion": {
+    "rules": [
+      "Minimalist animations. Use micro-interactions for hover, focus, and active states.",
+      "Avoid large page transitions to keep the clinical interface feeling fast and responsive.",
+      "Hover states must be a lighter hue of the active state with text color explicitly set."
+    ]
+  },
+  "icons_and_assets": {
+    "library": "@phosphor-icons/react",
+    "rationale": "Phosphor Icons provide a clean, legible, and highly professional look ideal for dense dashboards.",
+    "image_urls": {
+      "empty_states": [
+        {
+          "url": "https://images.pexels.com/photos/8442037/pexels-photo-8442037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "description": "Modern laboratory microscope. Use for 'No Lab Reports Found' or 'Test Master Empty' states.",
+          "category": "empty_state"
+        }
+      ]
+    }
+  },
+  "accessibility": {
+    "rules": [
+      "All interactive elements MUST include a data-testid attribute (e.g., data-testid='new-visit-submit').",
+      "Text must meet APCA contrast standards. Never use gray-on-gray for clinical data.",
+      "Focus states must have a 2px offset ring with a high-contrast color (focus:ring-2 focus:ring-slate-400 focus:ring-offset-2)."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Prioritize 'Scan-Speed Architecture'. Critical data (vitals, pending payments) must be in the top-left quadrant.",
+    "Implement the layout strictly using HTML/Tailwind and Shadcn components. Avoid pure HTML inputs.",
+    "For the Test selection multi-select, ensure smooth UX for searching and adding tests, instantly updating the TestTotal field.",
+    "WhatsApp links must be generated as actual 'wa.me' URLs. Render them clearly with Phosphor's Whatsapp icon.",
+    "Do NOT center align the app container. All forms, tables, and paragraphs must be left-aligned for reading flow.",
+    "Ensure PDF Generation (Receipt/ECG) relies on standard frontend PDF libraries (like jspdf or @react-pdf/renderer) with a clean preview before download.",
+    "Follow 'Flat Density' avoidance: Do not give every number the same visual weight. The 'North Star' metric must be visually dominant.",
+    "Build the application utilizing .js/.jsx extensions since the environment is configured for JavaScript, not TypeScript."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "You MUST NOT apply universal transition (e.g., transition: all). Always add transitions for specific interactive elements excluding transforms.",
+    "You MUST NOT center align the app container, i.e., do not add `.App { text-align: center; }` in the css file.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations separate good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Use `sonner` for toasts, located in `/app/src/components/ui/sonner.jsx` or equivalent JS path.",
+    "All interactive and key informational elements MUST include a data-testid attribute.",
+    "CRITICAL: DO NOT use complete `transparent` background in header, overlays, any surface that has content under it. Example: Dropdown with transparent background.",
+    "You have .js files not .tsx file, so share the guideline for .js files not for .tsx files."
+  ]
+}

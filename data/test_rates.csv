@@ -1,0 +1,865 @@
+ID,Test,Charges,Type
+3edf2b33,First Trimester Quad-lifecycle,"₹3,500",Special
+1544131b,ECHO 2D,"₹2,200",Cardiac
+ee167396,AB Index,₹800,Diabetes Test
+0f4f0c07,Absolute Eosinophilic Count (AEC),₹100,Routine
+395ab8fd,Absolute Lymphocyte Count,₹250,Routine
+ff0213ac,Absolute Monocyte Count,₹250,Routine
+5eaf74b4,Absolute Neutrophilic Count,₹250,Routine
+4989b6ec,Acetyl Choline Receptor Antibody (ACHR),"₹3,300",Special
+0bd9cbea,Acid Phosphatase Total,₹300,Routine
+fd8ad51d,Acid Phosphatase Prostatic,₹400,Routine
+ca404df3,Activated Partial Thromboplastin Time (APTT),₹600,Special
+9cda3809,Activated Protien C-resistance (APCR),"₹4,200",Special
+30b5789c,Adenosine Deaminase (ADA) Serum,₹550,Routine
+973dfe26,Adreno Corticotrophic Hormone (ACTH),"₹1,500",Routine
+2c6b2789,Alanine Transaminase (Alt/SGPT),₹200,Routine
+b61d9707,Albumin,₹180,Routine
+058b5254,Aldolase,"₹1,000",Special
+4c0d5bfb,Aldosterone,"₹2,250",Special
+64d4bb63,Aldosterone Renin,"₹6,700",Special
+ce6eff47,Alkali Denaturation Test,₹300,Special
+4460752a,Alkaline Phosphatase (Alp),₹200,Routine
+d3306121,Allergen - Aspergillus FumIgAtus (Specific IgE),"₹1,300",Special
+389f647e,Allergic Profile - Food,"₹3,000",Special
+45468506,Allergic Profile - Food & Inhalation,"₹6,000",Special
+1ded1c77,Allergic Profile Enivironment,"₹3,000",Special
+081ab1a4,Allergy Ecezema Panel,"₹16,300",Special
+d507c13f,Allergy Panel- Drug,"₹6,100",Special
+80fbfa56,Alpha Feto Protein (AFP),₹800,Special
+1b92cd06,Alpha Feto Protein (AFP) - Titre,"₹1,250",Special
+6607bdf1,Amoebiasis IgG Antibody,"₹1,300",Special
+9fc4e364,Amylase,₹500,Routine
+581fd27b,ANA Profile,"₹3,800",Special
+7dbf0d92,ANCA - Myeloperoxidase (P-ANCA),"₹1,100",Special
+c9ad70d3,ANCA - Serine Proteinase (C-ANCA),"₹1,100",Special
+540e0f86,ANCA (IFA) (reflux Mpo/pr3 Antibodies),"₹2,500",Special
+625c16e6,Androgen Index,"₹3,000",Special
+e1bcad9f,Androsteindione (a4),"₹2,000",Special
+d0e7eca7,Antenatal Profile I,₹250,Routine
+a5680f56,Anti Centromere Anti Body,"₹1,600",Special
+f3cf6c71,Anti Cyclic Citrullinated Peptide Antibody,"₹1,200",Special
+9835a004,Anti Cysticercosis Anti Body - IgG,"₹1,600",Special
+98705503,Anti Diuretic Hormone (ADH),"₹5,100",Special
+e39c1087,Anti DNAse B (anti Deoxyribonuclease B),"₹2,000",Special
+3214266d,Anti Ds DNA Anti Body(Solid Phase Mathod),"₹1,000",Special
+3be761ce,Anti Ds DNA(IFA Method),"₹1,600",Special
+c7f0aebf,Anti Endomysial Anti Body,"₹2,000",Special
+657a1600,Anti Gliadin Antibody - IgA,"₹1,900",Special
+a6656c73,Anti Gliadin Antibody - IgG,"₹1,900",Special
+c64bf3ef,Anti Glomerular Basement Mebrane (GBM) Antibody,"₹1,600",Special
+d506c905,Anti JO,"₹1,500",Special
+d248f8b2,Anti Lkm Antibody,"₹1,900",Special
+ec946e6c,Anti Mag Antibodies,"₹4,250",Special
+96396339,Anti Mitochondiral Ab (IFA),"₹1,900",Special
+26083d7d,Anti Mularian Hormone (AMH),"₹2,500",Special
+bc05f6de,Anti Nuclear Anti Body(ANA),₹750,Special
+a2bfa88f,Anti Nuclear Antibody Titre,"₹1,500",Special
+9ab9e020,Anti Nuclear Antibody(IFA Method),"₹1,500",Special
+45997894,Anti Phospholipid Antibody IgG,₹750,Special
+5ed5d657,Anti Phospholipid Antibody IgM,₹750,Special
+89fe390a,Anti R N p,"₹1,800",Special
+1a9e693c,Anti S S A (RO) Ab,"₹1,550",Special
+a869da20,Anti S S B (LA) Ab,"₹1,550",Special
+c449939e,Anti Saccharomyces Cerevisiae (ASCA) IgA Antibody,"₹2,100",Special
+dc714301,Anti Saccharomyces Cerevisiae (ASCA) IgG Antibody,"₹2,100",Special
+5f8e0133,Anti Scl-70 Antibodies,"₹1,650",Special
+9ea6df2e,Anti Sm-anti Body,"₹1,700",Special
+fb58a2ae,Anti Smooth Muscle Ab,"₹1,900",Special
+396d64da,Anti Thrombin -III,"₹3,000",Special
+e19379a6,Anti Thyroglobulin Ab,₹800,Special
+eaf85f34,Anti Tpo Antibody (Anti Microsomal Ab),₹800,Special
+9032bfe7,Apolipoprotein-B (APO-B),₹550,Special
+2cae3a7b,Apolipoprotien-A1 (APO-A1),₹550,Special
+6e6bca20,APts Test,₹350,Special
+2117d8f7,Aquaporin-4 (NMO) Antibody,"₹4,500",Special
+f14b505e,Arogyam,"₹1,300",Routine
+41c5f428,Arthritis Basic Screen,₹550,Routine
+2e16f973,Arthritis Profile,"₹1,320",Routine
+5e54ce46,ASO Titres - Qualitative (location),₹450,Routine
+f9405215,ASO Titres (Anti Stereptolysin O),₹450,Routine
+c93af90d,Aspartate Transaminase (SGOT / Ast),₹200,Routine
+546d94ba,Auto Immune Liver Disease Profile-1,"₹4,700",Special
+269831fe,Bence Jones Protiens (bj Protien),₹400,Routine
+677edd25,Beta - D - Glucan,"₹7,000",Special
+f1059db2,Beta -2-glycoprotein I-IgG,"₹1,200",Special
+c5bcba1d,Beta -2-glycoprotein I-IgM,"₹1,200",Special
+30b8e239,Beta 2 Microglobulin,"₹1,500",Special
+abc7331f,Beta Human Chroionic Gondotropin (Beta HCG),₹700,Special
+965fe602,Beta Human Chroionic Gondotropin-titre (Beta HCG Titre),₹750,Special
+f2aaaffa,Bile Acids,"₹1,700",Special
+b53336cc,Bile Salts & Bile Pigiments (BSBP),₹120,Routine
+0af26094,Bilirubin Total & Direct,₹250,Routine
+43195c52,Biothesiometer,"₹1,000",Diabetes Test
+b5e60d26,Bleeding Time (BT),₹100,Routine
+62959d3f,Bleeding Time & Clotting Time (BT&CT),₹220,Routine
+cd9b6d7f,Blood Grouping and Rh Typing,₹200,Routine
+1ce0f45a,Blood Grouping and Rh Typing(Gell Technic),₹300,Routine
+0c6171ff,Blood Urea,₹200,Routine
+7334443c,Blood Urea Nitrogen,₹200,Routine
+db8e1c89,BOH Profile,"₹1,500",Special
+2936ffe5,Bone Profile,"₹3,500",Routine
+171dd0fc,Braca 1&2 Profile,"₹15,900",Special
+7ff5d9ec,BREAST CANCER PROFILE,"₹2,250",Special
+e11d3dfa,Breast Marker Profile,"₹5,000",Special
+2cf93394,BSL R,₹100,Routine
+f3c546ed,C-peptide,"₹1,450",Special
+944b56df,C-reactive Protein (CRP),₹500,Routine
+ddc28d45,C1 Esterase Inhibitor,"₹5,550",Special
+9ababb47,CA 19.9,"₹1,050",Special
+9f9882c8,CA 72.4,"₹1,800",Special
+b7a4dbc4,CA-125,₹850,Special
+c5aa2401,CA-15.3 C0006,"₹1,250",Special
+775a5f4e,Calcium,₹200,Routine
+4670c08b,Calcium Creatinine Clearance,₹700,Routine
+98f59c88,CAN's,"₹1,000",Diabetes Test
+b20b78e8,CarbamezAPine (tegretol) C0032,₹850,Special
+d888b720,Carcinoembryonic Antigen(CEA),₹850,Special
+15d84eab,Cardiac profile,"₹4,000",Special
+4918de12,Cardiac Screen,₹400,Routine
+f671f131,Cardiac Screening,"₹1,000",Special
+a5306f50,Cardiolipin IgA Antibody,₹750,Special
+ea7ba818,Cardiolipin IgG Antibody,₹750,Special
+f92a0269,Cardiolipin IgM Antibody,₹750,Special
+53570053,Cardiolipin Package,₹400,Special
+8bf29ea8,Cardiovascular Risk Profile,"₹3,200",Special
+f4751d8c,Ch-50 (complement Total),"₹3,900",Special
+8221a446,Chicken Guniya RNA Detection by PCR,"₹4,500",Special
+68afd934,Chikunguniya IgG,₹750,Special
+b8292828,Chikunguniya Serology,₹800,Special
+bd350c5e,Chlamydia Pneumoniae - IgG,"₹2,250",Special
+1349c5f9,Chlamydia Pneumoniae - IgM,"₹2,250",Special
+7d50ae0f,Chlamydia Trachomatis IgA,"₹1,050",Special
+aa213241,Chlamydia Trachomatis IgG,"₹1,050",Special
+d008a7e8,Chlamydia Trachomatis IgM,"₹1,050",Special
+c55b0a98,Cholesterol-HDL,₹250,Routine
+aa4781c0,Cholesterol-LDL,₹350,Routine
+bb7fa9cc,Cholesterol-Total,₹300,Routine
+a48151dc,Cholesterol-VLDL,₹300,Routine
+f85505b3,Cholinesterase,₹750,Routine
+7b9087a5,Clotting Time (CT),₹100,Routine
+4501d6c6,Coagulation / Bleeding Profile -1,"₹1,300",Special
+503e835d,Coagulation / Bleeding Profile -2,"₹3,000",Special
+526394c7,Coagulation Profile ,"₹3,000",Special
+21c613d4,Coagulation Screen,₹450,Special
+0f0c0145,Collagen / SLE Profile,"₹2,400",Special
+f3dc446f,Complement 3 (C3),₹750,Special
+ee634f39,Complement 4 (C4),₹750,Special
+62ae1c62,Complement C3 / C4,"₹1,350",Special
+b2b8252b,Complete Blood Count With ESR,₹350,Routine
+cd0834ce,Complete Blood Picture (CBP),₹350,Routine
+c8d6ff7e,Complete Stool Examination (CSE),₹200,Routine
+90c74938,Urine Examination Routine,₹200,Routine
+d556b73b,Consultation 1st,₹700,Cons
+55ff252a,Consultation after 6 month,₹700,Cons
+c2603157,Consultation Follow Up,₹500,Cons
+f4379590,Coombs Test (Direct),₹325,Special
+b49379fc,Coombs Test (Indirect),₹325,Special
+e0f53ee8,Cortisol ,₹800,Special
+9f0ccefa,Covid Screening Profile I,"₹1,750",Special
+39be7ee0,Creatine Kinase Mb (CPK-MB),₹600,Routine
+4db060cb,Creatinine Clearance Test,₹650,Routine
+ac2abc73,Creatinine Kinase (CPK),₹400,Routine
+420bcac8,Creatinine Serum,₹200,Routine
+ae8cc744,Dehydroepiandrosterone Sulphate (DHEA-S),₹750,Special
+868886bf,Dengue - IgG,₹600,Special
+81af324f,Dengue - IgM,₹600,Special
+059adfff,Dengue Ns Antigen,₹600,Special
+4a23c408,Dengue NS-1 Rapid,₹600,Routine
+234d2f8c,Dengue Profile,"₹1,200",Routine
+941567e5,Dengue Rapid,₹600,Routine
+773f5ae5,Dengue Rapid - IgG,₹700,Routine
+c99e3fe5,Dengue Rapid - IgM,₹700,Routine
+002ee09d,Dengue Serology,"₹1,800",Special
+6f99bea1,DHEA,"₹2,800",Special
+f09bf827,Di Hydro Testosterone,"₹4,200",Special
+6a04e9ff,Diabetic Package (p),₹400,Routine
+fa648164,Diabetic Profile,"₹4,000",Routine
+857d2bfc,Doppler Carotid,"₹3,000",Doppler
+7d75d035,Doppler Lower Limb (both) Arterial,"₹5,500",Doppler
+2190576f,Doppler Lower Limb (both) Aterial &venous,"₹9,000",Doppler
+304291fa,Doppler Lower Limb (both) Venous,"₹5,500",Doppler
+0d96c0e8,Doppler Lower Limb (single ) Venous,"₹3,000",Doppler
+3fba542c,Doppler Lower Limb (single) Arterial,"₹3,000",Doppler
+91fa93aa,Doppler Lower Limb (single) Arterial & Venous,"₹5,500",Doppler
+c4546fa1,Doppler OBS,"₹2,500",Doppler
+b85dc328,Doppler Renal,"₹4,000",Doppler
+0a985a61,Doppler Scrotal,"₹2,500",Doppler
+504240b9,Doppler Upper Limb (both) Arterial,"₹5,500",Doppler
+1ba9a8b6,Doppler Upper Limb (both) Venous,"₹5,500",Doppler
+f1ee5517,Doppler Upper Limb (both)arterial & Venous,"₹9,000",Doppler
+3dfe3a5c,Doppler Upper Limb (single) Arterial,"₹3,000",Doppler
+8881470e,Doppler Upper Limb (single) Venous,"₹3,000",Doppler
+a3c960dc,Doppler Upper Limb (single)arterial & Venous,"₹5,500",Doppler
+44caae58,Drug Allergy - ACTH,"₹1,300",Special
+040ef97b,Dual Marker - Life Cycle,"₹2,300",Special
+76b9185d,Dual Marker Prisca,"₹2,300",Special
+88fdc6b1,ECG,₹300,ECG
+c15ae4c0,Echinococcus (hydatid Serology) - IgG,"₹1,650",Special
+f26087c6,Electrolyte Profile,₹100,Routine
+a7b67cbf,Epstein Barr Virus - IgG,"₹2,000",Special
+69e99704,Epstein Barr Virus - IgM,"₹2,050",Special
+2d6d44e0,Erythrocyte Sedimentation Rate (ESR),₹180,Routine
+b9150d23,Erythropoitein,"₹2,100",Special
+776ef5dd,Estradiol (E2),₹600,Special
+0199b2e3,Estradiol (E2) (pooled),₹750,Special
+253938c4,"Estroil, Unconjugated (E3)","₹1,500",Special
+fa21435d,Extended Glucose Tolerance Test (GTT),₹550,Routine
+cc79ae77,Factor - IX (plasma),"₹3,100",Special
+f584c199,Fasting Blood Glucose (FBS),₹100,Routine
+45a6c387,Fasting Insulin,₹750,Special
+9b51e59e,Female Infertility Basic,"₹1,100",Special
+a285fa64,Ferrittin,₹850,Special
+712ae7f9,Ferrittin Titre,"₹1,300",Special
+eddc870b,Fertility Profile I,₹230,Special
+e5e22ac5,Fertility Profile II,₹250,Special
+8ff16886,Fertility Profile III,₹256,Special
+fd478afd,Fertility Profile IV,₹450,Special
+24565e51,Fever Basic Profile,₹300,Routine
+8eb55396,Fever Panel(multiplex PCR),"₹5,700",Special
+14df6183,Fever Profile,₹800,Special
+0cc724f6,Fibrinogen,₹600,Special
+b2068468,Fibrinogen DegrADAtion Products (FDP),"₹1,200",Routine
+52854525,Filarial / Micro Filarial Antigen,"₹1,000",Special
+2c745a37,Foetal Hb (Qualitative),₹800,Special
+0df32a2b,Folic Acid / Folate,₹900,Special
+94434ef6,Follicle Stimulating Hormone (FSH),₹375,Special
+299837a6,Follicle Stimulating Hormone (FSH) (pooled),₹450,Special
+4b1691a7,Free Beta HCG,"₹1,200",Special
+6a85fce7,"Free T3, Free T4, Ultra TSH",₹950,Special
+7c8373d0,Free-PSA,"₹1,100",Special
+36cf70e2,Freelite Chains Disease (kAPPA & Lambda),"₹4,500",Special
+aed66411,Fructosamine,"₹1,000",Special
+c598f297,"FSH , LH - Ratio",₹750,Special
+332ae528,"FSH, LH, Prolactin",₹950,Special
+7e21129a,Fundus examination,₹800,Diabetes Test
+a9602a1b,GAD-65,"₹6,500",Special
+f29e67fa,Gamma Glutamyl Transferase (GGT),₹400,Routine
+58ea36a7,Gene Xpert MTB With Rifampicin Resistance,"₹3,600",Special
+1ecef567,Glucose 6 Phosphate Dehydrogenase (G6PD),₹750,Routine
+5519a9a1,Glucose Chalenge Test (GCT),₹350,Routine
+94d9e479,Glycated Haemoglobin (HbA1C),₹600,Routine
+30729793,Growth Hormone,₹800,Special
+45ec95d8,Haemoglobin (HB),₹120,Routine
+f94d15ec,Haemoglobin Electrophoresis,"₹1,500",Routine
+1308513f,Haemoglobinuria,₹350,Routine
+d0805bf9,Haemogram,₹350,Routine
+4e06118a,Hair Definecial Profile,₹900,Special
+3b83a010,Haptoglobin,"₹2,400",Routine
+8f2a3b0e,Hb Variants by HPLC,₹800,Routine
+5c7e12fc,Health Check,₹300,Routine
+88fa333c,Health Check III,₹600,Routine
+1e71991a,Health Combo Check Profile - III,"₹1,800",Routine
+dea228f4,Health Combo Check Profile I,₹400,Routine
+a8423171,Health Combo Check Profile II,₹600,Routine
+01598d95,Helicobacter Pylori - IgA,"₹1,900",Special
+b9161fda,Helicobacter Pylori - Stool,"₹1,400",Special
+1318fecf,Hepatitis A Virus - IgG,₹800,Special
+f9a949a1,Hepatitis a Virus - IgM,₹800,Routine
+18dcab8d,Hepatitis a Virus RNA Detection,"₹8,000",Special
+82f06311,Hepatitis A Virus Total,"₹1,200",Special
+00da73bb,Hepatitis B Core Antibody - Total,₹800,Special
+710ed346,Hepatitis B Core Antibody IgM (anti Hbc-IgM),₹750,Special
+49c34919,Hepatitis B Envelope Antibody (HBeAb),₹650,Special
+0c6c7211,Hepatitis B Envelope Antigen (HBeAg),₹650,Special
+539b946b,Hepatitis B Marker Profile,"₹1,000",Routine
+ffe684d8,Hepatitis B Surface Antibody Total (anti Hbs Ag),₹750,Special
+792ea199,Hepatitis B Surface Antigen (HbsAg),₹550,Routine
+fce99cf7,Hepatitis B Surface Antigen (Rapid),₹450,Routine
+2edd5994,Hepatitis B Surface Antigen Elisa,₹550,Special
+baf83be1,Hepatitis B Virus (Qualitative),"₹4,000",Routine
+38c8cc3c,Hepatitis B Virus (quantitative),"₹6,000",Special
+39fc63cf,Hepatitis B Virus Drug Resistant &genotype,"₹8,000",Special
+0b5d4bf9,Hepatitis C Antibody (HCV) IgM,"₹1,600",Special
+c4007465,Hepatitis C Virus - Elisa,₹550,Special
+0e4b2751,Hepatitis C Virus -Genotyping,"₹7,500",Special
+2dcdf9aa,Hepatitis C Virus (HCV Antibody),₹800,Special
+7f4637c2,Hepatitis C Virus (Qualitative),"₹4,000",Special
+fcb7533f,Hepatitis C Virus (quantitative),"₹6,000",Special
+57b5d6fd,Hepatitis D Virus -RNA Detection by PCR,"₹8,200",Special
+3cbb5325,"Hepatitis Delta Virus (anti HDV), IgM","₹2,750",Special
+e312f2c5,Hepatitis E Virus - IgG,₹800,Special
+33803d37,Hepatitis E Virus - IgM,₹900,Special
+ab4a4f13,Herpes Simplex Virus 2 - IgG,₹500,Special
+9c95c719,Herpes Simplex Virus 2 - IgM,₹500,Special
+51552f20,Herpes Simplex Virus I - IgG,₹500,Special
+80440039,Herpes Simplex Virus I - IgM,₹500,Special
+a29af20f,Herpes Simplex Virus I & Ii - IgG,₹500,Special
+ea2740a0,Herpes Simplex Virus I & Ii - IgM,₹500,Special
+53d261cd,High Sensitive CRP (HsCRP),"₹1,200",Special
+16378b13,High Sensitive Thyroid Stimulating Hormone (TSH),₹400,Routine
+d841bbd5,HIV - 1 RNA Qualitative,"₹2,200",Special
+0bdbfd73,HIV - Elisa,₹550,Routine
+aca8b531,HIV (I & II) (Tridot),₹550,Routine
+e591379a,HIV 2 RNA PCR - Qualitative,"₹4,100",Special
+800ffe98,HIV Monitoring,"₹1,700",Special
+2ab3dfb1,HIV P-24 Antigen,"₹3,800",Special
+0e6e0eb9,HIV Western Blot Test,"₹2,500",Special
+066ea08b,HIV-1 Proviral DNA PCR,"₹3,900",Special
+69c93077,HIV-1 Quantitative ( Viral Load),"₹2,200",Special
+ccdd4e75,HIV-2-RNA Quantification (viral Load),"₹3,900",Special
+427b22c3,HIV(Combo),₹550,Routine
+0c6d0cc9,Homocysteine,"₹1,200",Routine
+6ebac594,HSG,"₹5,000",HSG
+679ba54d,HSV - DNA Detector,"₹5,500",Special
+30d49aba,HSV Type 1&2 Anti Bodies IgG,₹500,Special
+10b665da,HSV Type 1&2 Anti Bodies IgM,₹500,Special
+42c31fe7,HTLV-1 & II Ab,"₹4,400",Special
+105b3675,Human Papilloma Virus DNA Detector,"₹2,900",Special
+7964465b,Immunofixation Electrophoresis - Qualitative,"₹5,550",Special
+7684c154,Immunofixation Electrophoresis - Quantitative,"₹7,650",Special
+61998859,Immunofixation-quantitative Urine,"₹8,000",Special
+4f14d921,Immunoglobulin - IgA,₹650,Routine
+d27463fe,Immunoglobulin - IgE(Total),₹650,Special
+2c5e7972,Immunoglobulin - IgG,₹650,Routine
+59693e2a,Immunoglobulin - IgM,₹650,Routine
+76630c1b,Infectious Diseases,₹300,Routine
+2c9ef1e2,Inhibin A,"₹1,250",Special
+728cd4b3,"Inhibin B , Serum","₹2,000",Special
+04119085,Insulin,₹750,Special
+4feaa4d1,Insulin Antibody,"₹2,000",Special
+b0a314c8,Insulin Glucose Ratio,₹750,Routine
+fd8f3fe9,Insulin Like Growth Factor (iGF-I),"₹2,800",Special
+589d0e4d,Insulin Resistance Index,"₹1,100",Special
+5df910b5,Intact Parathyroid Hormone (iPTH),"₹1,200",Special
+07d28b5c,Interleukin - 6 (IL-6),"₹3,500",Special
+a18d14c0,Intrinsic Factor Antibody,"₹3,400",Special
+5ec1c00c,Ionic Calcium,₹400,Routine
+6d7a244f,Iron,₹400,Routine
+04093376,Iron Deficienct Profile,₹375,Special
+9207f477,Iron Studies,₹750,Routine
+767c7510,Islet Cell Antibody,"₹2,100",Special
+b5a77ebb,Ketone Body( Beta Hydroxybutyrate),"₹1,465",Special
+a8609d94,Kidney Basic Screen,₹125,Routine
+a750ae1d,"Kidney Function Test (urea, Crea, Na+, K+)(KFT)",₹700,Routine
+961920bf,Kidney Profile,₹300,Routine
+4d137642,Lactate,₹950,Routine
+c811b2a1,Lactate Dehydrogenase (LDH) - Serum,₹550,Routine
+0980b894,Lambda Light Chains,"₹2,900",Special
+593a4614,LE Cells,₹350,Special
+4df19bdf,Leptospira Antibody - IgG,"₹1,100",Special
+ed36671a,Leptospira Antibody - IgM,"₹1,100",Special
+16fa3ad0,Levetiracetam,"₹5,200",Special
+bbb1751c,Lipase,₹600,Routine
+9dbeca89,Lipid Profile (LPD),₹600,Routine
+fd5d8114,Lipoprotein a (lp-a),"₹1,062",Routine
+5ab0a382,Liver Function Test (LFT),₹650,Routine
+233ad63d,Liver Profile - II,₹600,Special
+eeaac813,Lupo Care Profile,"₹4,400",Special
+1e226b1c,Lupus Anti Coagulant,"₹1,400",Special
+ecbbd383,Luteinising Hormone (LH),₹375,Special
+eb6dc7b8,Luteinising Hormone (LH) (pooled),₹450,Special
+3b65749d,Magnesium,₹400,Routine
+b03b1a04,Malaria DNA Detection,"₹3,200",Special
+a5f7d3b7,Male Infertility Basic,₹600,Special
+ff748989,Measles IgG Antibody,₹900,Special
+b0318cf9,Measles IgM Antibody,"₹1,900",Special
+d3ae00e1,Mega Health Checkup,₹500,Routine
+25b31f48,Methotrexate,"₹3,200",Special
+2d5cfb59,Micro Albumin (spot Urine),₹600,Routine
+ae5ef8ca,Micro Albumin Creatinine Ratio (spot Urine),₹800,Routine
+cc221547,Microsatelite Instability (msi),"₹14,000",Special
+c6ad7c93,MMR Screen,"₹1,500",Special
+c71465d2,Mumps Antibody - IgG,"₹1,900",Special
+598eae53,Mumps Antibody - IgM,"₹1,900",Special
+c87ae407,Musk Antibodies,"₹6,200",Special
+46e963af,Myasthenia Gravis,"₹9,900",Special
+d5605b02,Mycoplasma Pneumoniae - IgG,"₹2,200",Special
+e8621edc,Mycoplasma Pneumoniae - IgM,"₹2,200",Special
+0532b5c4,Myoglobin Serum,"₹2,200",Special
+1411f8b4,Myoglobinuria,₹300,Special
+9966a02c,Myositis Profile -IgG 16 Antigen,"₹17,000",Special
+c4783acb,Neurosonogram,"₹2,000",USG
+fd24c42b,NTBPro BNP,"₹3,000",Special
+e47793b3,Occult Blood (stool),₹200,Routine
+59962aa2,Occult Blood (urine),₹200,Routine
+5fda0013,Oral Glucose Tolerance Test (OGTT),₹350,Routine
+60b97c79,Oral-glucose Tolerance Test,₹450,Routine
+82e4d8ae,Ortho Screen,₹400,Routine
+7f032db0,Osmotic Fragility Test,₹550,Special
+88389b77,PAPp a,"₹1,350",Special
+d7a6d549,Parasite - F,₹350,Routine
+79ce60d9,Parasite - V & F,₹650,Routine
+d8883505,Parasite Index,₹650,Routine
+ea9f186f,Paul Bunnel Test (Monospot),"₹1,750",Routine
+25b6b437,PCOD Panel,₹900,Special
+989ef32d,PCOD Profile,"₹6,000",Special
+713e53c4,Peripheral Smear Examination (PBS),₹100,Routine
+6c79a25d,Phenobarbital (Gardinal),"₹1,100",Special
+27455fc1,Phorphobilinogen (Qualitative),₹400,Routine
+24224b84,Placental Growth Factor,"₹6,500",Special
+c81e5e9b,Plasma Renin,"₹5,300",Special
+f9145573,Plasma Renin Direct,"₹3,400",Special
+3e6a064b,Platelet Antibody,"₹6,800",Special
+e150754e,Platelet Count,₹200,Routine
+5edd3955,Podiascan,₹800,Diabetes Test
+64f39d42,Polarizing Microscopy,"₹1,000",Special
+35fb5048,Polycystic Ovaries Screen (PCOD Screen),"₹1,700",Special
+0ffbb1e8,Post Lunch Blood Glucose (PLBS),₹100,Routine
+86553356,Post Prandial Blood Glucose,₹100,Routine
+12a8278b,Potassium Serum,₹250,Routine
+53e20724,Pre Operative Profile,₹400,Routine
+d922f263,"Pre-albumin , Serum",₹900,Special
+070e7430,Pregnancy Test,₹150,Routine
+17006358,Pro-calcitonin,"₹2,900",Special
+506bc78a,Progesterone,₹600,Special
+aaeae035,Prolactin (PL),₹375,Special
+c4b8778a,Prolactin (pooled),₹450,Special
+b4b991b5,Prolactin Titre,₹550,Special
+2c8fc7ed,Propoxyphene,₹800,Special
+7a7f740d,Prostate Specific Antigen (PSA),₹750,Special
+c3a69a8d,Protein C,"₹5,500",Special
+2a126640,Protein Electrophoresis,"₹1,000",Special
+6d57aa9d,Protein S,"₹4,500",Special
+ea6020da,Prothrombin Time (PT),₹325,Special
+07a1b780,PSA With Free PSA Ratio,"₹1,500",Special
+f4e13814,Pyruvate,"₹2,200",Special
+16de652c,Quadruple Marker Life Cycle,"₹3,000",Special
+e1d88a06,Quadruple Marker Prisca,"₹3,000",Special
+9ba0d35b,RA Factor IgA,₹0,Special
+e40fc1cc,Random Blood Glucose (RBS),₹100,Routine
+dd9732b4,Rapid Plasma Reagen ( VDRL),₹350,Routine
+38a7cd4d,Rbc Folate,"₹2,050",Special
+b23ad8b7,Reducing Substances ( Stool ),₹150,Routine
+879e723e,Reducing Substances ( Urine ),₹150,Routine
+68ce98f0,Renal Function Test,₹650,Routine
+b8185ad4,Renal Profile,"₹3,000",Routine
+36e3658a,Retrovirus Ag/ Ab (Combo),₹600,Special
+d2914c26,Rf IgG,"₹1,200",Special
+2d977d04,Rh Antibody - Titres,₹650,Special
+d90a5cd6,Rheumatoid Factor ( RA Factor ),₹500,Routine
+5844a7a7,Rheumatoid Factor IgM Antibody,₹750,Special
+0c685896,Rnp -SM Antibody,"₹1,800",Special
+5d964873,Rota Virus Detection,"₹1,500",Special
+54b2b230,Rubella Avidity IgG,"₹1,300",Special
+8c48486b,Rubella Virus - IgG,₹450,Special
+8205a595,Rubella Virus - IgM,₹450,Special
+a15c1c07,Salmonella IgG / Typhi Dot IgG,₹700,Special
+d410746f,Salmonella IgM / Typhi Dot IgM,₹700,Special
+4ea16a35,Sars Cov-2 IgG Antibody,₹900,Special
+c022d748,Sars Cov-2 IgM Antibody,₹900,Special
+da4415f5,Scrub Types IgM,₹0,Special
+c85b12b8,Scrub Typhus IgM,"₹1,100",Special
+62e9b358,Serum Transferrin,"₹1,500",Routine
+83b84932,Sex Hormone Binding Gloubin (SHBG),"₹2,350",Special
+f404a546,Sodium Serum,₹250,Routine
+bceaf818,Soluble Liver Antigen (sLA),"₹2,800",Special
+b3a36d63,Soluble Transferrin Receptor,"₹1,100",Special
+f6f7bc6f,Sp Health Check,₹330,Routine
+e266ef77,Sperm DNA Fragmentation,"₹8,100",Special
+415ec54f,Spot Urine for Albumin Creatinine Ratio (UACR),₹600,Routine
+ffb2ae13,Spot Urine for Calcium,₹250,Routine
+43bc9b1e,Spot Urine for Calcium : Creatinine Ratio,₹500,Routine
+43d64356,Spot Urine for Protein : Creatinine Ratio,₹500,Routine
+e0ff194a,Spot Urine for Sodium,₹250,Routine
+681f9778,Sputum for Occult Blood,₹200,Routine
+fe93c714,STD PROFILE,"₹3,000",Routine
+c5b99f16,Stool for Bile Salts & Bile Pigments,₹120,Routine
+7aa2e968,Stress Test,"₹2,200",Cardiac  
+9833a0f2,STS (Standard Test for Syphilis ),₹350,Routine
+6fbcfaef,Surgical Profile (Major),"₹3,800",Routine
+53c9444a,T3 (Total),₹300,Routine
+b29668d1,"T3, T4",₹550,Routine
+b243f62e,"T4,TSH",₹550,Routine
+49c7ba31,TB Gold,"₹3,200",Special
+4fd25c35,TB Gold (qr),₹0,Special
+264683fa,TB Quantiferon,"₹3,200",Special
+63bae361,TB Quantiferon Gold (cro),₹800,Special
+efadd1cc,TB-feron,"₹3,200",Special
+8b9aab5a,Testosterone-free,"₹1,200",Special
+7fb2e50f,Testosterone-pooled,₹650,Special
+83325048,Testosterone-Total,₹550,Special
+068d69f9,Thalaseemia Screen,₹352,Special
+82d658ea,Thalassemia Screen,₹800,Routine
+84e89045,Thrombophilia Profile,"₹4,000",Special
+63b14e73,Thyroglobulin,"₹1,600",Special
+b164a3f9,Thyroid Ab (Anti TPO & Anti Tg),"₹1,550",Special
+5f61bfae,Thyroid Profile II,₹180,Routine
+c6070a5b,Thyroid Profile III,₹128,Routine
+985eb44c,Thyroid Proflie IV,₹180,Special
+7f70cd01,Thyroid Stimulating Hormone (TSH),₹300,Routine
+a63154f5,Thyroxine - Free (FT4),₹650,Routine
+9a9210f7,Thyroxine - Total (FT4),₹300,Routine
+3c3acab0,Thyroxine Binding Globulin (TBG),"₹8,100",Special
+c8131e44,TMT (Tread Mill Test),"₹1,800",Cardiac  
+07a99c26,TNF Alpha Tumour Necrosis Factor Serum,"₹4,000",Special
+b511e390,TORCH 4 IgM,"₹1,000",Special
+f1b208c7,TORCH PanelIgG ( 5 PArameters ),"₹1,200",Special
+e95d0ce8,TORCH PanelIgM( 5 APArameters ),"₹1,200",Special
+b2512b48,TORCH PCR,"₹12,250",Special
+b2441d08,TORCH Profile ( 10 PArameters ),"₹2,400",Special
+b61ae12e,TORCH Profile ( 8 PArameters ),"₹2,000",Special
+a0a629e2,TORCH Profile (8 PArameters),₹600,Special
+b30ec077,Total IgE,₹700,Special
+af5f1a67,Total Iron Binding (TIBC),₹500,Routine
+55709d50,Total Proteins ,₹300,Routine
+7ecd946f,Toxoplasma Avidity IgG,₹600,Special
+62656426,Toxoplasma DNA PCR,"₹5,500",Special
+2129f3e9,Toxoplasma Gondii - IgG,₹450,Special
+c2dd4b11,Toxoplasma Gondii - IgM,₹450,Special
+4c08f898,TPHA,₹700,Special
+9a60a009,TPMT Enzyme Activity,"₹7,300",Special
+dbeb05dc,Transferrin,"₹1,200",Special
+dae4b88f,Transferrin Saturation,₹650,Routine
+0963210c,Treponema (syphillis) Antibodies,"₹1,190",Special
+7522c2dd,Triglycerides (TG),₹250,Routine
+7a6f0956,Triodothyronine - Free (FT3),₹650,Routine
+1c4281d4,Triple Screen -life Cycle,"₹2,500",Special
+204c1717,Triple Screen Prisca,"₹2,500",Special
+a04733d4,TSH Receptor Antibody,"₹4,400",Special
+18aabc3a,Urea,₹200,Routine
+b4cd2ac9,Uric Acid (UA),₹300,Routine
+3adcd2c1,Urine Infection Screen,₹152,Routine
+e58ad81f,USG -trans Vaginal Scan (TVS),"₹1,500",USG
+a4b918b3,USG Abdomen & Pelvis,"₹1,300",USG
+d7f04f1c,USG Anomaly Scan,"₹2,500",USG
+31b07c0c,USG Biophysical Profile,"₹2,000",USG
+656c874d,USG Breasts (mamosonogram),"₹2,000",USG
+df38204c,USG Chest,"₹2,000",USG
+b48fdba8,USG Early Pregnancy,"₹1,200",USG
+76753b62,USG Fetal Echo,"₹2,500",USG
+24b78fc6,Abd Follicular Study Package USG,"₹1,300",OVL
+824632a4,Abd each visit Follicular Study USG,₹350,OVL
+88665d16,TVS each visit Follicular Study USG,₹450,OVL
+6496996a,USG Growth Scan,"₹2,000",USG
+fa2a4b78,KUB USG,"₹1,300",USG
+eca1f5a3,USG Neck / Thyroid,"₹1,800",USG
+3f305b1a,USG Nuchal Scan (early Tiffa),"₹2,000",USG
+eba36f40,USG Nuchal Scan (NT Scan),"₹2,200",USG
+9daac2f4,USG Nuchal Scan Twins(early Tiffa),"₹4,000",USG
+1caecebc,USG Perianal Scan,"₹2,500",USG
+c436c5bf,USG Pregnancy Doppler Twins,"₹5,000",USG
+1951698d,USG Pregnancy Routine,"₹1,500",USG
+96bb649b,USG Pelvis,"₹1,100",USG
+bd5feb8a,USG Scrotal Scan,"₹2,500",USG
+ad0a715c,USG Soft Tissue,"₹1,500",USG
+2340156c,USG Swelling,"₹2,000",USG
+0c21c67f,USG Thorax,"₹2,000",USG
+854bda7d,USG Tiffa,"₹2,500",USG
+2c82a383,USG Tiffa (twins),"₹4,500",USG
+b2dd82db,USG Twin Fetal Echo,"₹4,500",USG
+02f17c3b,USG Twin Routine Pregnancy,"₹3,000",USG
+2e6ab144,USG Whole Abdomen & TVS Pelvis,"₹1,500",USG
+4d50af76,Valproic Acid (sodium VAlproate),"₹8,400",Special
+600e75ba,Varicella - IgG,"₹1,800",Special
+6f6cfb2c,Varicella - IgM,"₹1,800",Special
+db40c970,"Varicella Zoster Virus (vzv) Qualitative, PCR","₹5,500",Special
+4bbaa1a1,VGKC Antibody Serum,"₹13,000",Special
+797c24b0,VGKC(voltage Gated Potassium Channel Abs),"₹14,900",Special
+966e8f00,Viral Screening,₹300,Special
+d4780403,Vitamin - B12,₹850,Special
+864efdce,Vitamin A,"₹4,200",Special
+73a98b59,Vitamin B 1(Thiamine),"₹3,500",Special
+a24b5ed3,Vitamin B12 Active Holo Transcobalamin Serum,"₹1,300",Special
+2829a5e7,Vitamin B2 Riboflavin,"₹3,200",Special
+e5a38aa8,Vitamin B6,"₹3,200",Special
+9a324940,Vitamin C,"₹4,200",Special
+fa627f5e,"Vitamin D Total 25, Oh","₹1,650",Special
+da5abe56,Vitamin D-25 Dihydroxy,"₹1,650",Routine
+cb712dc2,Vitamin E (Tocopherol),"₹4,000",Special
+e8d513fd,Vitamin Package,"₹2,000",Special
+e0ca1acc,"Vitamin-d 1,25 Dihydroxy Cholecalciferol","₹4,500",Special
+046d205e,VITAMINS PACK,₹800,Special
+919ed9d9,Weil Felix,"₹1,200",Special
+442bb570,Well woman,"₹3,000",Special
+15cca29c,WHOLE BODY CHECKUP - FEMALE,"₹6,500",Special
+7786ea20,WHOLE BODY CHECKUP - MALE,"₹6,500",Special
+620d88c7,Widal Test (Slide Method),₹400,Routine
+a4329ece,Widal Test (Tube Method),₹650,Routine
+c5281562,X Ray Thoracolumbar LAT,₹400,X Ray
+34329f24,X-ray Abdomen Erect,₹500,X Ray
+b8374ab0,X-ray Ankle AP & LAT View,₹800,X Ray
+25020773,X-ray Ankle AP & LAT Views,₹800,X Ray
+cd4152d7,X-ray Ankle AP OR LAT View,₹800,X Ray
+4fb9cef8,X-ray Ankle AP View,₹400,X Ray
+2df36028,X-ray Ankle AP View,₹400,X Ray
+5c5a9d89,X-ray Ankle AP View,₹400,X Ray
+84bd8045,X-ray Ankle LAT View,₹400,X Ray
+adfc4f15,X-ray Ankle LAT View,₹400,X Ray
+4cf168ad,X-ray Ankle LAT View,₹400,X Ray
+c4e7c7f3,X-ray Arm (humurs) AP & LAT View,₹800,X Ray
+7f337e29,X-ray Arm AP /LAT View,₹800,X Ray
+4cc6029d,X-ray Arm AP & LAT View,₹800,X Ray
+febd9dfa,X-ray Arm AP View,₹400,X Ray
+8a59749d,X-ray Arm AP View,₹280,X Ray
+75e76a63,X-ray Arm AP View,₹400,X Ray
+bbe5334c,X-ray Arm LAT View,₹400,X Ray
+dd602000,X-ray Both Ankle AP and LAT Views,"₹1,600",X Ray
+83b77a9b,X-ray Both Ankle AP View,₹400,X Ray
+65c23738,X-ray Both Ankle LAT Views,₹800,X Ray
+c383797e,X-ray Both Elbow AP OR LAT View,₹800,X Ray
+16e9543f,X-ray Both Elbow AP View,₹400,X Ray
+b39089c6,X-ray Both Elbow LAT View,₹800,X Ray
+27f74e33,X-ray Both Foot AP OR LAT Views,₹800,X Ray
+28833519,X-ray Both Foot AP Views,₹800,X Ray
+ce7d4d65,X-ray Both Foot LAT Views,₹800,X Ray
+37e6ac42,X-ray Both Hands AP View,₹800,X Ray
+470a44f3,X-ray Both Hands Oblique View,₹800,X Ray
+f4e395ee,X-ray Both Hands PA View,₹800,X Ray
+e5b04cf8,X-ray Both Knee AP Views,₹800,X Ray
+2dfb55e2,X-ray Both Knee Joints AP & LAT Views,"₹1,600",X Ray
+9626a206,X-ray Both Knee LAT View,₹800,X Ray
+a86d340f,X-ray Both Leg AP & LAT Views,₹800,X Ray
+e1464c58,X-ray Both Leg AP Views,₹800,X Ray
+b05d0500,X-ray Both Leg LAT View,₹800,X Ray
+1cfbb21f,X-ray Both Mastoids LAT Views,"₹1,000",X Ray
+3c29388f,X-ray Both Mastoids Oblique View,"₹1,000",X Ray
+2ca79b2f,X-ray Both Shoulder AP View,₹800,X Ray
+bfd8735f,X-ray Both Shoulder LAT View,₹800,X Ray
+3e8e6a05,X-ray Both Wrist AP & LAT View,"₹1,600",X Ray
+f165161b,X-ray Both Wrist AP View,₹800,X Ray
+579c8a6b,X-ray Calcinium Axil & LAT View,₹800,X Ray
+9a2f5655,X-ray Cervical Spine AP & LAT Views,₹800,X Ray
+9db35e23,X-ray Cervical Spine AP View,₹400,X Ray
+7b44d081,X-ray Cervical Spine LAT View,₹400,X Ray
+0a2229ec,X-ray Cervical Spine Oblique View,₹400,X Ray
+bbb6af90,X-ray Chest AP View,₹600,X Ray
+2622c50c,X-ray Chest LAT View,₹600,X Ray
+3025d6c6,X-ray Chest Oblique View,₹600,X Ray
+526a1428,X-ray Chest PA View,₹600,X Ray
+8b3eacf5,X-ray Clavical Bone AP View,₹400,X Ray
+cd588c88,X-ray Coccyx AP & LAT Views,₹800,X Ray
+96546af6,X-ray Coccyx AP View,₹400,X Ray
+a1574bab,X-ray Coccyx LAT View,₹400,X Ray
+79e619b1,X-ray Dorsal Lumber Spine AP & LAT View,₹800,X Ray
+12b27eaf,X-ray Dorsal Spine AP & LAT Views,₹800,X Ray
+cdd5994a,X-ray Dorsal Spine AP View,₹400,X Ray
+420a26bc,X-ray Dorsal Spine LAT View,₹400,X Ray
+32bb5e50,X-ray Elbow AP & LAT View,₹800,X Ray
+027e7543,X-ray Elbow AP & LAT Views,₹800,X Ray
+0f47c30e,X-ray Elbow AP View,₹400,X Ray
+594d4c39,X-ray Elbow LAT View,₹400,X Ray
+504d12d8,X-ray Finger AP & LAT Views,₹800,X Ray
+83ea9f3a,X-ray Finger AP Views,₹400,X Ray
+b61bb5ad,X-ray Finger LAT View,₹400,X Ray
+81f5bff6,X-ray Foot AP & LAT Views,₹800,X Ray
+f08c1c0a,X-ray Foot AP OR OBLIQUE View (single),₹400,X Ray
+0609d421,X-ray Foot AP View,₹400,X Ray
+12a852d3,X-ray Foot AP/OBLIQUE(LAT)view,₹800,X Ray
+eb87fee0,X-ray Foot LAT View,₹400,X Ray
+69a15f17,X-ray Fore Arm AP & LAT Views,₹800,X Ray
+345dfa4c,X-ray Fore Arm LAT View,₹400,X Ray
+8edaca68,X-ray Forearm AP OR LAT View,₹800,X Ray
+78b42d29,X-ray Forearm AP View,₹400,X Ray
+54990050,X-ray Forearm LAT View,₹400,X Ray
+379a7989,X-ray Forearm LAT View,₹400,X Ray
+868561c4,X-ray Hand AP / Obl View,₹800,X Ray
+bb7b4fe6,X-ray Hand AP & LAT Views,₹800,X Ray
+1d053450,X-ray Hand AP OR OBLIQUE View (single),₹800,X Ray
+2b90c0cf,X-ray Hand AP View,₹400,X Ray
+928ecd35,X-ray Hand LAT View,₹400,X Ray
+d50f9c6d,X-ray Hand Obl View,₹400,X Ray
+46faa0a0,X-ray Hand Obl View,₹400,X Ray
+df78da02,X-ray Hand Oblique View,₹400,X Ray
+ec8416f3,X-ray Heel AXL/LAT View .,₹800,X Ray
+2fc1d33d,X-ray Heel LAT View,₹400,X Ray
+a7084b09,X-ray Hip AP & lt View,₹800,X Ray
+aa080f05,X-ray Hip AP View,₹500,X Ray
+fe4f192f,X-ray Hip LAT View,₹400,X Ray
+c18dac20,X-ray Hip LAT View,₹400,X Ray
+da0d1c24,X-ray Knee AP & LAT View,₹800,X Ray
+17079e63,X-ray Knee AP & LAT Views,₹800,X Ray
+281385fe,X-ray Knee AP OR LAT View,₹400,X Ray
+061754a9,X-ray Knee AP View,₹400,X Ray
+650cedab,X-ray Knee AP View,₹400,X Ray
+785d7e49,X-ray Knee AP View,₹400,X Ray
+44747fb3,X-ray Knee LAT View,₹400,X Ray
+272bfa85,X-ray Knee LAT View,₹400,X Ray
+07672cb8,X-ray Knee LAT View,₹400,X Ray
+f0b933ab,X-ray Kub,₹500,X Ray
+79c4c18a,X-ray Leg AP & LAT View,₹800,X Ray
+db1769b2,X-ray Leg AP & LAT Views,₹800,X Ray
+f41108dd,X-ray Leg AP OR LAT View,₹400,X Ray
+6256b3a5,X-ray Leg AP View,₹400,X Ray
+74e35887,X-ray Leg AP View,₹400,X Ray
+5860b6d1,X-ray Leg AP View,₹400,X Ray
+d8b535e7,X-ray Leg LAT View,₹400,X Ray
+c8895ace,X-ray Leg LAT View,₹400,X Ray
+40c6eb24,X-ray Leg LAT View,₹400,X Ray
+5ebffe7f,X-ray Lower Limb AP & LAT View,₹800,X Ray
+d3db3bb1,X-ray Lumbar Spine AP & LAT Views,₹800,X Ray
+e700f02f,X-ray Lumbar Spine AP View,₹400,X Ray
+8bf9926e,X-ray Lumbar Spine LAT View,₹400,X Ray
+bd5f2f4f,X-ray Lumbar Spine Oblique View,₹400,X Ray
+bd785629,X-ray Lumber Spine AP OR LAT View,₹400,X Ray
+e5fab9dd,X-ray Lumber Spine AP View,₹400,X Ray
+53874198,X-ray Lumber Spine Flextion and Extection,₹800,X Ray
+eeb7e848,X-ray Lumber Spine LAT View,₹400,X Ray
+6f8be717,X-ray Mandible AP & LAT Views,₹800,X Ray
+66d0a1fd,X-ray Mandible AP View,₹400,X Ray
+9920c0c1,X-ray Mandible LAT View,₹400,X Ray
+5aa063d5,X-ray Mastoids LAT View,₹400,X Ray
+0ea975b6,X-ray Nasal Bone AP View,₹500,X Ray
+d8986a62,X-ray Nasal Bone Both LAT Views,"₹1,000",X Ray
+00753281,X-ray Nasal Bone LAT View,₹500,X Ray
+8f5974ec,X-ray Nasopharynx AP View,₹400,X Ray
+ac923ecb,X-ray Nasopharynx LAT View,₹500,X Ray
+58c4f275,X-ray Neck (soft Tissues) LAT View,₹400,X Ray
+ee042e8b,X-ray Neck AP View,₹400,X Ray
+4aaf9359,X-ray Neck Extention,₹800,X Ray
+01405719,X-ray Neck Flexion,₹800,X Ray
+37fb8a03,X-ray Neck Flexion & Extention,"₹1,600",X Ray
+07ea69ad,X-ray Orbit AP & LAT Views,₹800,X Ray
+7c80f96d,X-ray Orbit AP View,₹400,X Ray
+610558e1,X-ray Orbit LAT View,₹400,X Ray
+4f8f57f0,X-ray PAtella Skyline View,₹400,X Ray
+c76aece9,X-ray PAtella Skyline View Double Knee,₹800,X Ray
+843ace30,X-ray PAtella Skyline View Single Knee,₹400,X Ray
+889ea74a,X-ray Pelvis With Both Hip AP View,₹500,X Ray
+b054cbf0,X-ray Pelvis With Hip LAT View,₹400,X Ray
+2036e055,X-ray PNS,₹500,X Ray
+cb1f63bf,X-ray Sacrum AP & LAT Views,₹800,X Ray
+52613d0a,X-ray Sacrum AP View,₹400,X Ray
+d7bf2516,X-ray Sacrum LAT View,₹400,X Ray
+20b5e252,X-ray Shoulder AP & LAT Views,₹800,X Ray
+8567837b,X-ray Shoulder AP OR LAT View,₹400,X Ray
+e9df0d8c,X-ray Shoulder AP View,₹400,X Ray
+847a0631,X-ray Shoulder AXL /LAT View,₹400,X Ray
+d4d0ef98,X-ray Shoulder LAT View,₹400,X Ray
+d490ca18,X-ray Si Joints AP & LAT Views,₹800,X Ray
+9da7f546,X-ray Si Joints AP View,₹400,X Ray
+77f11885,X-ray Si Joints LAT View,₹400,X Ray
+a301dc9f,X-ray Skull AP & LAT Views,₹800,X Ray
+bd6b1416,X-ray Skull AP View,₹400,X Ray
+01083b36,X-ray Skull LAT View,₹800,X Ray
+ee77c317,X-ray Skull Oblique View,₹800,X Ray
+d1a95d55,X-ray Sternum AP View,₹600,X Ray
+64b6fafd,X-ray Sternum LAT View,₹600,X Ray
+a9e69ec9,X-ray Sternum Oblique View,₹600,X Ray
+5c02ed0c,X-ray Thigh AP & LAT View,₹800,X Ray
+e0ed9ed6,X-ray Thigh AP View,₹280,X Ray
+cd67607b,X-ray Thigh AP View,₹400,X Ray
+7923fb85,X-ray Thigh APView,₹400,X Ray
+07a6d2b1,X-ray Thigh LAT View,₹400,X Ray
+eba36eb4,X-ray Thigh LAT View,₹400,X Ray
+e3d80c67,X-ray Thigh LAT View,₹400,X Ray
+061e77a1,X-ray Tm Joint Open Mouth & Close Mouth,₹800,X Ray
+744ae9ed,X-ray Towns View,₹500,X Ray
+5003f37a,X-ray Wrist AP & LAT View,₹800,X Ray
+f98b58cd,X-ray Wrist AP & LAT Views,₹800,X Ray
+783a44c1,X-ray Wrist AP View,₹400,X Ray
+2145d76b,X-ray Wrist AP View,₹400,X Ray
+7730f620,X-ray Wrist AP View,₹400,X Ray
+f540edd6,X-ray Wrist LAT View,₹400,X Ray
+d391f107,X-ray Wrist LAT View,₹400,X Ray
+11d37209,X-ray Wrist LAT View,₹400,X Ray
+b0c9b9f5,X-ray Wrist Skyphoid View,₹500,X Ray
+63778ed6,Free TFT,₹950,Special
+80304737,Double Marker,"₹2,300",Special
+b696d8ea,TVS 500 USG,₹500,USG
+be1264e3,Doppler Umbilical,"₹2,200",Doppler
+43abf610,Vit D3,"₹1,600",Special
+9d75be8b,Extra,₹600,Routine
+489a95d2,TVS 200 USG,₹200,USG
+d66ff8c8,TVS 300 USG,₹300,USG
+e6e6c30f,TVS 400 USG,₹400,USG
+858b7ce5,TVS 100 USG,₹100,USG
+6180d34b,Complete Urine Examination (CUE),₹200,Routine
+a53adaf6,Thyroid Function Test,₹600,Special
+746b74c0,TFT,₹600,Special
+bf05e55a,X-ray Spine Entire,₹100,X Ray
+a0d5a0c1,USG OBS with Doppler Study,"₹2,500",Doppler
+ff29ecb9,USG OBS Doppler with Growth Scan,"₹2,500",Doppler
+b19a77a1,CBC,₹300,Routine
+7d18ba46,Consulting General,₹300,Cons
+7ab54693,USG Thigh,"₹2,000",USG
+d3d83528,Antenetal pro. with TSH,"₹1,700",Special
+7a58410f,BSL,₹100,Routine
+b8fecd7b,X-ray Shoulder Axial and Lateral,₹800,X Ray
+e038ab0a,X-ray AP and Lat Both Shoulder ,"₹1,600",X Ray
+2e271841,X-ray AP & Lat Both Ankle ,"₹1,600",X Ray
+ef8b7d8e,Extra 100,₹100,Routine
+e1773eef,Late Anomaly extra USG,₹500,USG
+4e59c70f,USG Abdomen - Pelvis Inguinal Hernia,"₹1,500",USG
+ec7f200d,P P  Insulin,₹750,Special
+c1844b59,Post P insulin,₹750,Special
+177a505b,X-ray Both Hip Jt. A/L View,"₹1,600",X Ray
+f4422974,Urine culture,₹600,Special
+383154d4,Umbilical Dopplar,"₹2,200",Doppler
+245e8797,Urine Praganancy Test,₹200,Routine
+f187c35e,Bsl fasting,₹100,Routine
+0e358cc5,Certificate,₹100,Routine
+a97b25ea,Small Parts USG,"₹1,500",USG
+ecb12b24,X-ray Both foot Lateral,₹800,X Ray
+c930caa7,X-ray Both Knee AP,₹800,X Ray
+468a7c21,Sputum For AFB,₹450,Special
+73eee1a7,Trop T,"₹1,200",Special
+0b1cb771,IV admin,"₹1,100",Cons
+a8bf8b3d,Orofer FCM,"₹3,000",Iron
+ea630569,TVS Follicular Study Package USG,"₹1,600",USG
+ed42beb7,ANC 1,"₹1,200",Special
+1d8ab12f,Synergen X Ray,₹175,X Ray
+091e2b2b,Abdomen USG + Early obs,"₹2,000",USG
+0417801a,Abdomen USG + Pelvis with TVS,"₹1,700",USG
+3ec8743b,Abdomen USG + Thorax USG,"₹2,100",USG
+15302f72,Three view on single film,"₹1,200",X Ray
+b25f73d4,Whole Spine X Ray collage,"₹2,500",X Ray
+f98560cd,MP (Rapid),₹300,Routine
+180f6155,Twin Early Pregnency USG,"₹2,000",USG
+00a575cf,Hypertension Profile,"₹3,100",Special
+3b8b0215,Perianal - Perineal USG,"₹2,500",USG
+20b41e85,Scrotum Child USG,"₹1,500",USG
+c7734814,Scrotum Adult USG,"₹2,000",USG
+e1a4a2b5,TVS Pelvis USG,"₹1,500",USG
+d88f05a1,Lead Sr,"₹2,000",Special
+d9822557,Twins late Obs Growth Scan,"₹3,500",USG
+33999321,Twins anomaly Late Tiffa scan,"₹4,500",USG
+16416a15,Twins Late Tiffa scan,"₹4,500",USG
+5f7992b5,Obst. Routine USG > 3 Month,"₹1,800",USG
+1f4bdd3b,Ovulation Study By abdomen,"₹1,300",OVL
+cf1f2fdb,Ovulation Study By abdomen per visit,₹350,OVL
+45abe438,Ovulation Study By TVS,"₹1,600",OVL
+b05b8221,Ovulation Study By TVS per visit,₹450,OVL
+31bebc26,Anomely scan,"₹2,500",USG
+c5f8f6ad,Calcium Phosphorus,₹400,Routine
+f0d0671e,Anti CCP,"₹1,200",Special
+f576e233,Triplet NT Scan,"₹7,000",USG
+e84a6d3f,Fistula,"₹2,000",USG
+5248a36f,X-ray Both Heel Lateral,₹800,X Ray
+bf66768e,Growth scan with BPF,"₹2,000",USG
+839af625,Advance HSG,₹500,HSG
+7fe202c6,Balance HSG,"₹4,500",HSG
+5ca85da3,24 Hour Urine Metanephrines,"₹1,500",Special
+6240be14,D Dimer,"₹1,000",Special
+7ccfc801,Chest X Ray Two views,"₹1,000",X Ray
+36ff3cf2,Stool Culture & Sensitivity,₹900,Routine
+4a2ed174,Nasopharynx (Lat) for Adenoid,₹500,X Ray
+6bf01e15,HPRL,₹375,Special
+b9b34822,DHEA-S,"₹2,800",Special
+d819dbb7,HCV Card,₹500,Special
+20add7fa,TSH,₹400,Special
+d10bc8b5,Preoperative fitness,₹700.00,Cons
+e829fe14,Triplet Early,"₹3,600",USG
+6705061f,X-ray Thoraco A/L,₹800,X Ray
+f7edaeda,Obs Growth and Umbilical Doppler,"₹2,200",USG
+d9b06e21,Iron Injection IV,"₹5,300",Cons
+4045492c,USG Abdomen - Pelvis with Hepatic Doppler,"₹1,800",USG
+81e4bcd3,USG Abdomen Pelvis - TVS with TPS,"₹2,000",USG
+04e6c2ea,"Ankle - AP, LAT, OBLIQUE","₹1,200",X Ray
+2e0878f2,Trop I Card,"₹1,400",Special
+aa81304b,USG Abdomen - Pelvis with Portal Vein Doppler,"₹2,000",USG
+aaad5f62,Abdomen Pelvis for Liver study,"₹1,500",USG
+6a3c06bf,Nasopharynx (Lat) for Adenoid,₹500,X Ray
+4fef5aa8,USG Abdomen - Pelvis Pre void - Post void,"₹1,500",USG
+b4bbc3fb,Stool - Calprotectin,"₹2,500",Special
+9a5f40f1,X-ray Femur AP and Lat,₹800,X Ray
+5f77db60,BPP (Obst),₹200,USG
+4401e86f,BPP (Obst) 1,₹500,USG
+3d880cfe,Advance Peripheral Doppler,₹500,USG
+f3704ba4,Advance 2 D ECHO,₹500,Cardiac
+2ecd8a01,NT proBNP,"₹2,800",Special
+64adc789,TPS - 300 ,₹300,USG
+4fbe8e3d,TPS - 400,₹400,USG
+2515b6b1,TPS - 500,₹500,USG
+ff614bb3,Balance 2 D ECHO,"₹1,700",Cardiac
+5a11e9d0,Reticulocyte Count,₹450,Routine
+426d54aa,Holter 1 day,"₹5,500",Cardiac
+155fc947,Holter 3 day,"₹10,000",Cardiac
+6058e0cd,OSA Study,"₹7,000",Cardiac
+f9c219d8,Holter,"₹2,000",Cardiac
+d38997b8,ABPM,"₹2,000",Cardiac
+3459b0f0,Anemia Profile,"₹2,600",Routine
+0f36bc58,IgE level,₹900,Special
+61bf97f1,RFT with eGFR,₹750,Routine
+9e04e9dd,3 D Image,"₹1,000",USG
+ee9f6420,USG KUB Pre-Post Void,"₹1,500",USG

@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 210 40% 98%;
+        --foreground: 222 47% 11%;
+        --card: 0 0% 100%;
+        --card-foreground: 222 47% 11%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 47% 11%;
+        --primary: 215 25% 27%;
+        --primary-foreground: 210 40% 98%;
+        --secondary: 214 32% 91%;
+        --secondary-foreground: 222 47% 11%;
+        --muted: 214 32% 91%;
+        --muted-foreground: 215 16% 47%;
+        --accent: 201 96% 32%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 215 25% 27%;
+        --chart-1: 201 96% 32%;
+        --chart-2: 215 25% 27%;
+        --chart-3: 25 95% 53%;
+        --chart-4: 142 71% 45%;
+        --chart-5: 47 96% 53%;
+        --radius: 0.5rem;
+    }
+    .dark {
+        --background: 222 47% 6%;
+        --foreground: 210 40% 98%;
+        --card: 222 47% 8%;
+        --card-foreground: 210 40% 98%;
+        --popover: 222 47% 8%;
+        --popover-foreground: 210 40% 98%;
+        --primary: 210 40% 98%;
+        --primary-foreground: 222 47% 11%;
+        --secondary: 217 33% 17%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 217 33% 17%;
+        --muted-foreground: 215 20% 65%;
+        --accent: 201 96% 32%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 63% 31%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 217 33% 17%;
+        --input: 217 33% 17%;
+        --ring: 213 27% 84%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    html, body, #root {
+        height: 100%;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'IBM Plex Sans', system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Manrope', system-ui, sans-serif;
+        letter-spacing: -0.01em;
+    }
+    code, .mono {
+        font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+    }
+}
+
+@layer components {
+    .metric-label {
+        @apply text-[11px] font-semibold tracking-[0.14em] uppercase text-slate-500;
+    }
+    .metric-value {
+        @apply text-3xl font-bold tracking-tight text-slate-900;
+        font-family: 'Manrope', sans-serif;
+    }
+    .card-clinical {
+        @apply bg-white border border-slate-200 rounded-lg;
+    }
+    .table-clinical thead th {
+        @apply text-[11px] font-semibold uppercase tracking-wider text-slate-500 bg-slate-50 px-3 py-2.5 text-left border-b border-slate-200;
+    }
+    .table-clinical tbody td {
+        @apply px-3 py-2.5 text-sm text-slate-700 border-b border-slate-100 align-top;
+    }
+    .table-clinical tbody tr:hover {
+        @apply bg-slate-50;
+    }
+    .pill {
+        @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold;
+    }
+    .pill-completed { @apply bg-emerald-100 text-emerald-800; }
+    .pill-inprocess { @apply bg-sky-100 text-sky-800; }
+    .pill-sent { @apply bg-indigo-100 text-indigo-800; }
+    .pill-updated { @apply bg-violet-100 text-violet-800; }
+    .pill-ecgdone { @apply bg-amber-100 text-amber-800; }
+    .pill-pending { @apply bg-rose-100 text-rose-800; }
+    .pill-muted { @apply bg-slate-100 text-slate-700; }
+
+    .link-accent {
+        @apply text-sky-700 hover:text-sky-900 underline-offset-2 hover:underline transition-colors;
+    }
+}
+
+/* subtle scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: hsl(214 32% 85%); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(214 32% 75%); }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* selection */
+::selection { background: hsl(201 96% 32% / 0.2); color: hsl(222 47% 11%); }

@@ -1,0 +1,21 @@
+{
+  "summary": "Backend-only testing of new /api/anc/followups?include_excluded=true param. All 8 pytest cases passed (5 shape/consistency + 3 scratch-visit reason scenarios: DND, Bhabha (MTP), Abnormal).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/test_anc_followups_excluded.py",
+    "/app/test_reports/pytest/anc_excluded.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py anc_followups (~L947): logic is clean; excluded rows are correctly gated by ±7d window when include_excluded=true, and never leak into today/upcoming/overdue (verified).",
+    "exclusions counts (bhabha_mtp, dnd_or_abnormal) are computed over ALL visits with LMP, while excluded[] is window-filtered — the >= relationship is preserved as documented in the review request.",
+    "Row shape includes both patient_id and known_case_of in addition to the 9 keys listed in the request; superset of contract — OK."
+  ],
+  "updated_files": ["/app/backend/tests/test_anc_followups_excluded.py"],
+  "success_rate": {"backend": "100%", "frontend": "n/a (skipped per request)"},
+  "seed_data_creation": "3 transient TEST_ANC_* visits created and deleted within parametrized test; no residual data.",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "test_anc_followups_excluded.py fully covers include_excluded contract (default empty, non-empty with param, row shape/keys, reason enum, window bounds, no active-bucket overlap, exclusions>=list counts, and scratch-visit reason classification for DND/Bhabha/Abnormal). Safe to reuse as regression."
+}

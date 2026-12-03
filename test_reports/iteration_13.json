@@ -1,0 +1,42 @@
+{
+  "summary": "Iteration 13 backend testing complete: verified ANC follow-up exclusion rules (Bhabha=MTP, DND, Abnormal) and the new Marathi WhatsApp template with DD-Mon-YYYY (Weekday) date format. All 10 pytest tests pass.",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_iter13_anc_exclusions_marathi.py",
+    "/app/test_reports/pytest/iter13_results.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py is 1719 lines — consider splitting into routers per domain (visits, anc, reports, dashboard) for maintainability.",
+    "Exclusion filter logic (Bhabha / DND / Abnormal) is duplicated between /api/anc/followups (~line 962-978) and /api/dashboard/stats (~line 830-839). Extract into a helper like _should_skip_anc(visit) to keep them in sync.",
+    "Both build_anc_reminder_msg and build_anc_overdue_msg return the exact same template (whatsapp_utils.py L156-173); either drop one or vary content — currently overdue callers pass days_ago that is never used."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_iter13_anc_exclusions_marathi.py"
+  ],
+  "success_rate": {"backend": "100% (10/10)", "frontend": "not tested"},
+  "seed_data_creation": "Created 4 scratch visits (patient_name prefix TEST_ITER13_*) during tests — all deleted in module teardown fixture.",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Test file uses pytest.mark.xdist_group to force serial execution on one xdist worker (needed because scratch visit creates otherwise race with dashboard fetch). Live DB anc numbers may drift; the tests only check sanity inequalities, not exact counts.",
+  "verified": [
+    "exclusions object present with bhabha_mtp and dnd_or_abnormal (ints >= 0)",
+    "No Bhabha doctor in any list (case-insensitive)",
+    "Scratch visit with advice='DND ...' excluded",
+    "Scratch visit with advice='Abnormal ...' excluded",
+    "Scratch visit with doctor_name='Bhabha' excluded",
+    "wa_link contains all required Marathi substrings (नमस्कार <name>, रुग्णाचे नाव, मागील तपासणी, पुढील तपासणीची तारीख, PCPNDT नियमानुसार, *YES*, *CHANGE*, clinic name & address, 7998874488)",
+    "Date rendered as DD-Mon-YYYY (Weekday) — raw YYYY-MM-DD absent from message body",
+    "'मागील तपासणी :' line equals item's current_tests",
+    "dashboard.anc_today == len(followups.today)",
+    "listed + excluded <= total visits with LMP (no double-counting)"
+  ]
+}

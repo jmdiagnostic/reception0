@@ -1,0 +1,41 @@
+{
+  "summary": "Iteration 4 verified end-to-end: status auto-progression via mark-sent (upgrade-only, no downgrade) and monthly close-out (JSON + landscape full PDF + per-doctor payout PDF) with finance gating. 28/28 new backend tests PASS; 22/22 iter3 regression tests PASS. Frontend /monthly page renders with 7 grand-total cards, 101 doctor group cards, Payout PDF buttons, Full PDF header button, previous-month default; FinanceGate shows for unauth; Visits status filter includes all 5 statuses; sidebar Finance section includes Monthly Report.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "POST /api/visits/{id}/mark-sent/{kind}", "issue": "Endpoint is not finance-gated (open to any client). Given the app scope (single-clinic staff) that is acceptable, but worth documenting."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Monthly Close-Out (finance user)", "issues": ["101 doctor groups render as separate cards on one very long page. Consider client-side pagination or collapse-all/expand-all for months with >30 doctors. Not blocking."]}
+    ]
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_iter4_status_monthly.py",
+    "/app/backend/tests/test_auth_and_bill.py",
+    "/app/test_reports/pytest/pytest_iter4.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py continues to grow (~1120 lines). Splitting into routers (auth, visits, reminders, reports, import) is now overdue.",
+    "STATUS_RANK includes legacy aliases 'Sent'=1, 'ECG Done'=2, 'Receipt Updated'=2 so imported historical rows are treated correctly by advance_status. Good.",
+    "advance_status is upgrade-only via rank comparison — no downgrade path exists, verified by tests.",
+    "compute_status_from_tests still short-circuits when status=='Completed', preserving mark-sent progression during subsequent PUT updates. Good.",
+    "_build_monthly_groups groups by doctor_name using trimmed name; non-RC-eligible doctors have tentative_rc=0 in the imported rows, so their group's rc totals 0 as required. Verified.",
+    "Groups sorted by (-rc, -revenue, doctor). Grand total matches sum of group aggregates within float tolerance. Verified.",
+    "Monthly full PDF and per-doctor PDF both require finance auth (401/403/200 verified). Case-insensitive doctor match verified. 404 verified for absent doctor.",
+    "monthlyReport() API client passes month param via query — matches backend Query signature. Good."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_iter4_status_monthly.py (new — 28 tests)"
+  ],
+  "success_rate": {"backend": "100% (28/28 iter4 + 22/22 iter3 regressions)", "frontend": "100% on tested flows (/monthly gate, groups, PDF hrefs, picker default, sidebar nav, Visits status filter)"},
+  "test_credentials": "Reused iter3 tokens: Bearer 'qa_finance_token' (whitelisted) and 'qa_nonwhite_token' (403). See /app/memory/test_credentials.md.",
+  "seed_data_creation": "No new seed data — used pre-imported 2026-06 dataset (777 rows across 101 doctor groups). Test visits are POSTed and DELETEd per test.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iter4 acceptance criteria all verified. Run tests with: `export REACT_APP_BACKEND_URL=https://db-from-sheet.preview.emergentagent.com && pytest backend/tests/test_iter4_status_monthly.py`. Real month with visits used: 2026-06."
+}

@@ -1,0 +1,40 @@
+{
+  "summary": "Iteration 5 verified end-to-end. Backend: 21/21 new tests PASS (Patient Master finance-gated dedup + q search, Discount Audit finance-gated threshold+month + by_staff, ECG Reports open-access + only_with_findings + q). Regression: 50/50 iter3+iter4 tests still PASS. Frontend: /ecg-reports (open-access) shows 43 ECGs in June (all with findings), toggle off findings reveals 46 total; preview/download/whatsapp buttons render per row. /patients (auth) shows 5 grand-total cards (2231 unique / 2725 visits / ₹43.5L LTV / ₹39.92L paid / ₹66,425 balance), search 'priyanka' filters to 28 rows, sorted by lifetime value desc. /discount-audit (auth) shows 218 rows for 2026-06 totalling ₹88,352, by-staff cards render (— Unknown — 217, MAYA 1). Sidebar: ECG Reports in OPEN section, Patient Master/Payment Alerts/Discount Audit/RC/Monthly in FINANCE section with lock icons when unauth. FinanceGate shown on /patients when unauth.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "GET /api/reports/patient-master", "issue": "q search uses $regex on raw string — special regex chars (e.g. '.', '(') would break the query. Not a security issue (finance-gated), but re.escape or a text index would be safer."},
+      {"endpoint": "GET /api/reports/patient-master", "issue": "first_visit_date derived via $last after $sort desc — works but only correct if visits collection actually has both endpoints in the group. For patients with a single visit, first==last which is correct. Verified via PM UI (multiple visits show distinct first/last dates)."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "/discount-audit", "issues": ["'By Staff' card can overflow horizontally when many staff buckets exist; wrapping works but could benefit from a compact list at >5 buckets. Non-blocking."]},
+      {"screen": "/patients", "issues": ["Table is very wide (10 columns) on 2231 rows — client-side virtualization would improve initial paint. Non-blocking; renders in <3s."]}
+    ]
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_iter5_reports.py",
+    "/app/test_reports/pytest/pytest_iter5.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py has now grown to ~1280 lines with 5 report endpoints — splitting into routers (reports.py, visits.py, auth.py) is strongly recommended before iter6.",
+    "Patient Master pipeline uses {$sort:{date:-1,time:-1}} → $group with $first/$last for dates. $last after sort returns the earliest date (as intended). Verified functionally: multi-visit patients show first < last. Good.",
+    "Discount Audit falls back to '— Unknown —' bucket for null/empty staff — matches spec. Verified: 217/218 June rows are unknown, 1 attributed to MAYA.",
+    "ECG endpoint uses `tests.type: 'ECG'` match — same pattern as `/api/visits?test_type=ECG`. Deliberately open-access per spec (front desk needs it). No PII risk beyond what's already visible.",
+    "ECG frontend's sendToDoctor flow: fetches wa link → opens window → calls mark-sent. If the mark-sent call fails silently the visit won't upgrade — could add error toast on the markSent promise. Minor.",
+    "PatientMaster.jsx uses `isError` from useQuery to detect 401/403 and render FinanceGate. `retry: false` is set — good, prevents 3× 401 hammering."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_iter5_reports.py (new — 21 tests)"
+  ],
+  "success_rate": {"backend": "100% (21/21 iter5 + 50/50 iter3+iter4 regression)", "frontend": "100% on tested flows (ECG open, PM auth+search, DA auth+month, FinanceGate on unauth PM, sidebar sections & lock icons)"},
+  "test_credentials": "Bearer 'qa_finance_token' (whitelisted) and 'qa_nonwhite_token' (403). Cookie 'session_token=qa_finance_token' for browser tests. See /app/memory/test_credentials.md.",
+  "seed_data_creation": "No new seed data — used existing imported 2026-06 dataset (2725 visits, 2231 unique patients, 43 ECGs with findings, 218 discounts >= ₹100).",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iter5 acceptance criteria all verified. Real data numbers: PM totals unique=2231, visits=2725, LTV=₹43,54,027; DA 2026-06 count=218 total=₹88,352 with by_staff [Unknown:217, MAYA:1]; ECG 2026-06 count=46 (43 with findings). Run tests with: `export REACT_APP_BACKEND_URL=https://db-from-sheet.preview.emergentagent.com && pytest backend/tests/test_iter5_reports.py`."
+}

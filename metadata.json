@@ -1,0 +1,5 @@
+{
+  "name": "J M Diagnostic Centre Management",
+  "description": "Management system for JM Diagnostic Centre.",
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

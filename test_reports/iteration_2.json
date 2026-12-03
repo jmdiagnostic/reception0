@@ -1,0 +1,40 @@
+{
+  "summary": "Backend testing for new WhatsApp reminders queue + CSV import + mark-sent tracking. Created new test module (test_import_reminders.py) with 17 tests — all PASSING. Validated: CSV import parsing (date dd/mm/yyyy → ISO, ₹ money cleanup, pipe-split tests, category detection X Ray→X-Ray/Cons→Consultation), idempotent re-upload by patient_id (updates instead of duplicates), invalid-extension rejection, reminders/queue 5-bucket structure & counts, welcome/bill/review bucket eligibility rules (recent-only + mobile + status/balance filters), doctor_reports emitted per-report-field with kind_label + report_snippet truncation ≤80 chars, mark-sent for all 8 allowed kinds persists ISO timestamp on sent_flags, unmark clears to null, 400 on invalid kind, 404 on missing visit, welcome bucket excludes visit after mark-sent. Regression on dashboard/stats, /reports/rc, /reports/payment-alerts, /anc/followups, whatsapp links, receipt PDF — all pass.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "/reports/rc", "issue": "Historical CSV import created a doctor entry 'JMDC' (from rows where DRNAME was 'JMDC') which now appears in RC report. Pre-existing test_rc_report assertion 'JMDC not in doctors_in_report' fails. Consider filtering/normalizing self-referential DRNAME values (JMDC = the centre itself) during import."},
+      {"endpoint": "/import/csv", "issue": "Response reports 'skipped' but code never increments it — always 0. Cosmetic."},
+      {"endpoint": "/import/csv", "issue": "'replace_all' passed as query param (not multipart form) — works but undocumented. Consider explicit Query annotation."}
+    ]
+  },
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/test_import_reminders.py",
+    "/app/backend/tests/backend_test.py",
+    "/app/test_reports/pytest/pytest_new.xml",
+    "/app/test_reports/pytest/pytest_all.xml"
+  ],
+  "action_items": [
+    "Consider normalizing/skipping DRNAME='JMDC' during CSV import so JMDC does not appear as a doctor in RC reports (updates prior test_rc_report expectation).",
+    "Remove or actually populate the 'skipped' counter in /api/import/csv response."
+  ],
+  "critical_code_review_comments": [
+    "server.py is now 870+ lines; the CSV import + reminders logic should be split into routers/services to keep concerns isolated.",
+    "reminders_queue reads up to 2000 recent visits per call and does per-row work in Python. With 2725+ historical visits this is fine now, but for scale prefer a Mongo aggregation pipeline that filters is_recent + sent_flags server-side.",
+    "In parse_row, doctor_mobile is required to emit doctor_report bucket items, but the import silently drops report notifications when Drmobile is blank — no server-side warning/log. Acceptable but worth logging counts.",
+    "mark_sent / unmark_sent do not validate sent_flags schema — arbitrary side-effect fields could be set if SentFlags allowlist drifts. Currently guarded by the `allowed` set (good).",
+    "compute_status_from_tests is sticky-completed (once Completed, stays Completed) — documented in prior iteration; unchanged.",
+    "CSV parse decodes with errors='replace' — malformed rows won't raise but may produce garbled patient names. Consider tracking parse errors count in the response."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_import_reminders.py (new — 17 tests for new endpoints + regression)"
+  ],
+  "success_rate": {"backend": "97% (36/37 across full suite; 17/17 on new-endpoints suite)", "frontend": "not tested (per request)"},
+  "test_credentials": "N/A (no auth)",
+  "seed_data_creation": "Each session creates 2 imported visits (TEST_Alice / TEST_Bob) via /api/import/csv with unique TESTPID- patient_ids; cleaned up in session teardown.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "The 1 failing regression test (test_rc_report / JMDC) is caused by real historical data in the DB after the 2725-row import — not a code regression. If the main agent updates parse_row to skip DRNAME='JMDC', re-run tests/backend_test.py::test_rc_report. Test module tests/test_import_reminders.py uses unique TESTPID uuids per session and cleans up on teardown; safe to re-run.",
+  "rca of the issue": "Test isolation issue during iteration: initial test used naive CSV writer which broke on values containing commas (e.g. '₹1,300') and left orphaned records with wrong totals. Fixed by (a) switching to csv.DictWriter for proper quoting and (b) fetching test visits by unique patient_id (not by patient_name) so any prior orphan records do not contaminate assertions. All 17 tests now pass consistently."
+}

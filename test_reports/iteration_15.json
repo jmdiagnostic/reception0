@@ -1,0 +1,35 @@
+{
+  "summary": "Backend testing of Patient Portal (magic-link) + Google Review Funnel features. All 14 pytest cases passed (100%).",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": [
+    "/app/backend/tests/test_portal_review.py",
+    "/app/test_reports/pytest/portal_review.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py should be checked for size; if >700 lines, consider modularising (portal, review, whatsapp routes into separate routers).",
+    "Portal endpoint correctly rate-limit unaware — consider adding basic per-token rate limiting to prevent scraping via leaked tokens (non-blocking)."
+  ],
+  "updated_files": ["/app/backend/tests/test_portal_review.py"],
+  "success_rate": {"backend": "100%", "frontend": "not_tested"},
+  "test_credentials": "Finance bearer 'qa_finance_token'; sample portal token voMWUJjBcxmI (SANSKRUTI ORPE)",
+  "seed_data_creation": "Created + deleted one TEST_PORTAL_USER scratch visit during portal_token creation test (cleanup performed).",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "test_portal_review.py covers: portal_token backfill+creation, GET /api/portal/{token} + 404, portal bill.pdf, /api/review/click 302 to g.page + first-click-wins semantics, /api/reviews/prospects (auth-gated, contains clicked visits with wa.me link, excludes non-clicked), POST /api/reviews/{id}/thanked (404 for non-clicked, marks + removes from prospects), /api/visits/{id}/whatsapp includes portal_url + '📱 View your bill and reports online:' phrase in URL-decoded patient_bill wa_link. Uses REACT_APP_BACKEND_URL from env.",
+  "verified_behaviours": [
+    "All existing visits have valid portal_token (>=12 URL-safe chars)",
+    "POST /api/visits returns portal_token in response",
+    "GET /api/portal/{token} returns full expected schema without auth",
+    "Invalid token -> 404",
+    "Portal bill.pdf returns application/pdf > 3KB",
+    "/api/review/click/{id} 302 to Google URL",
+    "First-click-wins: review_clicked_at not overwritten; click_count increments",
+    "/api/reviews/prospects requires auth (401 without token)",
+    "Prospects contains clicked visit with valid wa.me link; excludes non-clicked",
+    "POST thanked on non-clicked -> 404",
+    "POST thanked sets review_thanked_at and removes from prospects",
+    "WhatsApp response includes portal_url and portal phrase in decoded wa_link"
+  ]
+}

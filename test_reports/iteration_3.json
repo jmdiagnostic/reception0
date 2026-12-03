@@ -1,0 +1,39 @@
+{
+  "summary": "Iteration 3 (auth + finance gating + bill.pdf + today-only reminders). Backend 22/22 tests PASS in new test_auth_and_bill.py. Frontend E2E validated logged-out and logged-in-whitelisted flows on Dashboard, /rc-report, /alerts, Reminders, and Visit Detail 'Bill & ECG PDF' tab. All acceptance criteria met.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "/api/auth/session", "issue": "POST reads body then falls back to X-Session-ID header — if body has non-JSON, error swallowed silently. Works but consider explicit content-type check."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Dashboard (logged out)", "issues": ["Multiple background 401 errors surface in browser console for /auth/me and /dashboard/finance calls — expected auth probes but noisy. Consider suppressing console.error for known-unauthenticated first probe."]}
+    ]
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_auth_and_bill.py",
+    "/app/test_reports/pytest/pytest_iter3.xml"
+  ],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "server.py now ~982 lines — even more urgent to split into routers/services (auth, visits, reminders, reports, import, pdf).",
+    "auth_utils.upsert_user returns the existing user dict without applying the newly-set name/picture from $set (returns pre-update snapshot). Cosmetic but confusing — either re-fetch or merge in Python.",
+    "session_token defaults to profile.get('session_token') from Emergent; if Emergent ever omits it, we fall back to secrets.token_urlsafe. Confirm that Emergent's returned token is what the frontend actually receives as httpOnly cookie value — otherwise mismatch on subsequent /auth/me could occur. (Current impl looks OK; noted for review.)",
+    "reminders_queue narrows welcomes/bills to today but still fetches up to 2000 rows including up to 7-day-old visits. Fine, but a $facet aggregation would be more efficient at 2725+ rows.",
+    "No test covers the actual Emergent OAuth end-to-end (unavoidable in headless); ensured 400/401 error branches are covered. MOCKED — Emergent Google login not testable in test env."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_auth_and_bill.py (new — 22 tests)",
+    "/app/memory/test_credentials.md (populated with QA session tokens)"
+  ],
+  "success_rate": {"backend": "100% (22/22 iter3 + regressions passing)", "frontend": "100% on tested flows"},
+  "test_credentials": "See /app/memory/test_credentials.md — Bearer tokens: 'qa_finance_token' (whitelisted drprashant@jmdiagnostic.org), 'qa_nonwhite_token' (non-whitelisted). Cookie name: session_token.",
+  "seed_data_creation": "Two users + two long-lived sessions in mongodb test_database (users user_qafinance01 & user_nonwhite01; sessions qa_finance_token & qa_nonwhite_token; expire in 7 days). Bill PDF test creates & deletes a throwaway visit per session.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Auth QA sessions are seeded and idempotent (see test_credentials.md). All iter3 acceptance criteria verified. Note previous iteration's pre-existing test_rc_report(JMDC not in doctors_in_report) may still fail because of historical CSV import data — unchanged from iter2.",
+  "mocked_apis_note": "Emergent Google OAuth /session-data endpoint is real but unreachable with a fake session_id in test env — only the 400 (missing) and 401 (Emergent rejects invalid id) branches were verified. Real login flow not exercised end-to-end."
+}
